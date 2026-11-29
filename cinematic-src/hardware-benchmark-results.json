@@ -1,0 +1,68 @@
+{
+    "revision":  "257db1694322b947b3a40301e3db77b9828c4a61",
+    "adapter":  {
+                    "renderer":  "ANGLE (Intel, Intel(R) HD Graphics 520 (0x00001916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+                    "vendor":  "Google Inc. (Intel)",
+                    "width":  827,
+                    "height":  731,
+                    "visibility":  "visible"
+                },
+    "active":  {
+                   "durationMs":  5005,
+                   "frames":  300,
+                   "fps":  59.94005994005994,
+                   "medianMs":  16.69999999999891,
+                   "p95Ms":  16.80000000000109,
+                   "over33ms":  0,
+                   "heap":  6780784
+               },
+    "lite":  {
+                 "durationMs":  5005.100000000002,
+                 "frames":  300,
+                 "fps":  59.93886236039237,
+                 "medianMs":  16.700000000000728,
+                 "p95Ms":  16.80000000000291,
+                 "over33ms":  0,
+                 "heap":  7118098
+             },
+    "activeHeap":  [
+                       {
+                           "name":  "Documents",
+                           "value":  4
+                       },
+                       {
+                           "name":  "Nodes",
+                           "value":  1545
+                       },
+                       {
+                           "name":  "JSHeapUsedSize",
+                           "value":  5701116
+                       },
+                       {
+                           "name":  "JSHeapTotalSize",
+                           "value":  9961472
+                       }
+                   ],
+    "liteHeap":  [
+                     {
+                         "name":  "Documents",
+                         "value":  4
+                     },
+                     {
+                         "name":  "Nodes",
+                         "value":  1550
+                     },
+                     {
+                         "name":  "JSHeapUsedSize",
+                         "value":  6036828
+                     },
+                     {
+                         "name":  "JSHeapTotalSize",
+                         "value":  9961472
+                     }
+                 ],
+    "runtimeErrors":  [
+
+                      ],
+    "limitations":  "Single five-second sample per mode; requestAnimationFrame cadence, not GPU presentation timing; no total RSS or GPU engine utilization measured."
+}
