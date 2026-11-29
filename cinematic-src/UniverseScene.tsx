@@ -1,6 +1,7 @@
 import React,{useEffect,useMemo,useRef} from "react";
 import {Canvas,useFrame} from "@react-three/fiber";
 import * as THREE from "three";
+import {cinematicMotion} from "./motion-state";
 type Props={onReady:()=>void;onFailure:()=>void};
 function OrbitSystem(){
  const group=useRef<THREE.Group>(null);
@@ -19,7 +20,7 @@ function OrbitSystem(){
  }),[]);
  useEffect(()=>()=>shader.dispose(),[shader]);
  const points=useMemo(()=>{const a=new Float32Array(360);let seed=19;for(let i=0;i<a.length;i++){seed=(Math.imul(seed,1664525)+1013904223)>>>0;a[i]=(seed/4294967296-.5)*11;}return a;},[]);
- useFrame((state,delta)=>{shader.uniforms.uTime.value+=Math.min(delta,.05);if(group.current){group.current.rotation.y=THREE.MathUtils.damp(group.current.rotation.y,state.pointer.x*.3,3,delta);group.current.rotation.x=THREE.MathUtils.damp(group.current.rotation.x,state.pointer.y*.2,3,delta);}if(satellite.current)satellite.current.rotation.z+=Math.min(delta,.05)*.22;});
+ useFrame((state,delta)=>{shader.uniforms.uTime.value+=Math.min(delta,.05);const travel=cinematicMotion.enabled?cinematicMotion.progress:0;state.camera.position.z=THREE.MathUtils.damp(state.camera.position.z,7.8-travel*1.2,3,delta);state.camera.position.x=THREE.MathUtils.damp(state.camera.position.x,travel*.38,3,delta);state.camera.lookAt(0,0,0);if(group.current){group.current.rotation.y=THREE.MathUtils.damp(group.current.rotation.y,state.pointer.x*.3,3,delta);group.current.rotation.x=THREE.MathUtils.damp(group.current.rotation.x,state.pointer.y*.2,3,delta);}if(satellite.current)satellite.current.rotation.z+=Math.min(delta,.05)*.22;});
  return <group ref={group} rotation={[.1,0,0]}>
   <points><bufferGeometry><bufferAttribute attach="attributes-position" args={[points,3]}/></bufferGeometry><pointsMaterial color="#a7dfff" size={.025} transparent opacity={.6} sizeAttenuation/></points>
   <mesh><sphereGeometry args={[1.14,48,32]}/><meshBasicMaterial color="#02040a"/></mesh>

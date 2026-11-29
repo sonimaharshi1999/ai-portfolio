@@ -20,3 +20,5 @@ GitHub Pages serves `main:/docs`.
 ## Cinematic preview
 
 [Engineering Universe](https://sonimaharshi1999.github.io/ai-portfolio/cinematic/) is a React-based, static-hosted cinematic preview with project search, category filters, case files and accessible professional-mode links. The cinematic site is a bundled React 19 + TypeScript + Vite application with no runtime CDN dependency. The existing professional and comic themes remain unchanged. The public catalog is regenerated from `data/resume.json` using the existing render script. Build locally with `cd cinematic-src`, `npm ci`, and `npm run build`; copy dist/index.html and dist/assets into docs/cinematic, preserving profile.json. Phase 3 adds a lazy-loaded React Three Fiber orbital scene, shader-based accretion disk, pointer response, off-screen suspension and CSS fallback for mobile, reduced-motion and low-memory devices. The 3D chunk is loaded only on eligible devices.
+
+Phase 4 adds desktop-only lazy-loaded GSAP ScrollTrigger, scroll-driven 3D camera travel, hero parallax and chapter reveals; reduced-motion and smaller screens retain the static layout.
