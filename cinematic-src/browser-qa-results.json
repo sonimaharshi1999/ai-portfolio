@@ -43,6 +43,106 @@
     "details": "stats and case-file navigation"
   },
   {
+    "name": "desktop accessibility WCAG A/AA",
+    "pass": true,
+    "details": {
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 147,
+          "samples": [
+            {
+              "target": [
+                ".scene-label"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "html": "<div class=\"scene-label\" aria-hidden=\"true\">ORBITAL SIMULATION / LITE</div>"
+            },
+            {
+              "target": [
+                ".hero-content > .eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<p class=\"eyebrow\">TRANSMISSION 001 / ENGINEERING DOSSIER</p>"
+            },
+            {
+              "target": [
+                "h1"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<h1>BUILDING<br><em>THE NEXT</em><br>FRONTIER.</h1>"
+            },
+            {
+              "target": [
+                "em"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<em>THE NEXT</em>"
+            },
+            {
+              "target": [
+                ".hero-copy"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<p class=\"hero-copy\">Maharshi Soni — AI/ML Engineer | Forward Deployed Engineer | Senior Automation Architect</p>"
+            },
+            {
+              "target": [
+                ".button[href$=\"#catalog\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<a href=\"#catalog\" class=\"button\">Enter the universe</a>"
+            },
+            {
+              "target": [
+                ".ghost.button[href$=\"#command\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<a href=\"#command\" class=\"button ghost\">Command center</a>"
+            },
+            {
+              "target": [
+                ".actions > .ghost.button[href$=\"resume.html\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<a href=\"../resume.html\" class=\"button ghost\">View résumé</a>"
+            },
+            {
+              "target": [
+                ".signal"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"signal\"><i></i>PROFILE SNAPSHOT / NOV 2026</span>"
+            },
+            {
+              "target": [
+                ".poster:nth-child(1) > .poster-art[aria-hidden=\"true\"] > .serial"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"serial\">01</span>"
+            },
+            {
+              "target": [
+                ".poster:nth-child(1) > .poster-art[aria-hidden=\"true\"] > .poster-code"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"poster-code\">MS // MLOPS</span>"
+            },
+            {
+              "target": [
+                ".poster:nth-child(2) > .poster-art[aria-hidden=\"true\"] > .serial"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"serial\">02</span>"
+            }
+          ]
+        }
+      ],
+      "passes": 25
+    }
+  },
+  {
     "name": "desktop runtime exceptions",
     "pass": true,
     "details": 0
@@ -60,5 +160,105 @@
     "name": "mobile command navigation and errors",
     "pass": true,
     "details": "resume navigation present; no runtime exceptions"
+  },
+  {
+    "name": "mobile accessibility WCAG A/AA",
+    "pass": true,
+    "details": {
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 146,
+          "samples": [
+            {
+              "target": [
+                ".hero-content > .eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<p class=\"eyebrow\">TRANSMISSION 001 / ENGINEERING DOSSIER</p>"
+            },
+            {
+              "target": [
+                "h1"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<h1>BUILDING<br><em>THE NEXT</em><br>FRONTIER.</h1>"
+            },
+            {
+              "target": [
+                "em"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<em>THE NEXT</em>"
+            },
+            {
+              "target": [
+                ".hero-copy"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<p class=\"hero-copy\">Maharshi Soni — AI/ML Engineer | Forward Deployed Engineer | Senior Automation Architect</p>"
+            },
+            {
+              "target": [
+                ".button[href$=\"#catalog\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<a href=\"#catalog\" class=\"button\">Enter the universe</a>"
+            },
+            {
+              "target": [
+                ".ghost.button[href$=\"#command\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<a href=\"#command\" class=\"button ghost\">Command center</a>"
+            },
+            {
+              "target": [
+                ".actions > .ghost.button[href$=\"resume.html\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<a href=\"../resume.html\" class=\"button ghost\">View résumé</a>"
+            },
+            {
+              "target": [
+                ".signal"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"signal\"><i></i>PROFILE SNAPSHOT / NOV 2026</span>"
+            },
+            {
+              "target": [
+                ".poster:nth-child(1) > .poster-art[aria-hidden=\"true\"] > .serial"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"serial\">01</span>"
+            },
+            {
+              "target": [
+                ".poster:nth-child(1) > .poster-art[aria-hidden=\"true\"] > .poster-code"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"poster-code\">MS // MLOPS</span>"
+            },
+            {
+              "target": [
+                ".poster:nth-child(2) > .poster-art[aria-hidden=\"true\"] > .serial"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"serial\">02</span>"
+            },
+            {
+              "target": [
+                ".poster:nth-child(2) > .poster-art[aria-hidden=\"true\"] > .poster-code"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+              "html": "<span class=\"poster-code\">MS // QA-AI-AUTOMATION</span>"
+            }
+          ]
+        }
+      ],
+      "passes": 25
+    }
   }
 ]
