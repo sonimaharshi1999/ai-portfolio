@@ -24,3 +24,5 @@ GitHub Pages serves `main:/docs`.
 Phase 4 adds desktop-only lazy-loaded GSAP ScrollTrigger, scroll-driven 3D camera travel, hero parallax and chapter reveals; reduced-motion and smaller screens retain the static layout.
 
 Phase 5 adds an opt-in featured InterviewGuruji motion-graphics trailer, with reusable Remotion source in trailer-src. To render other projects install its pinned dependencies and run npm run render -- "Exact project title". Add the validated video to the preview registry before publishing.
+
+Phase 6 adds a client-side profile command center: weighted keyword retrieval, structured profile answers, project case files and resume navigation. It is not an LLM and uses no external inference service. Test with node cinematic-src/command-engine.test.mjs.
