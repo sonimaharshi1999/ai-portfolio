@@ -394,15 +394,8 @@ def main():
     save_known_projects(known)
     save_resume_data(resume)
 
-    SITE_DIR.mkdir(parents=True, exist_ok=True)
-    portfolio_html = generate_portfolio_html(resume, repos)
-    with open(SITE_DIR / "index.html", "w", encoding="utf-8") as f:
-        f.write(portfolio_html)
-
-    resume_html = generate_resume_html(resume)
-    with open(SITE_DIR / "resume.html", "w", encoding="utf-8") as f:
-        f.write(resume_html)
-
+    # Inventory-only: published pages are rendered from data/resume.json.
+    # Run node scripts/render-profile.mjs to regenerate the portfolio.
     print(f"Done. {new_count} new projects indexed. Total: {len(resume.get('ai_projects', []))} projects, {len(resume.get('ai_skills', {}))} skills.")
 
 

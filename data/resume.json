@@ -1,0 +1,3686 @@
+{
+  "source_date": "2026-11-21",
+  "name": "Maharshi Soni",
+  "location": "Bangalore, India",
+  "email": "soni.maharshi1999@gmail.com",
+  "phone": "+91 7096325300",
+  "linkedin": "linkedin.com/in/maharshi-soni-b56736170",
+  "github": "github.com/sonimaharshi1999",
+  "title": "AI/ML Engineer | Forward Deployed Engineer | Senior Automation Architect",
+  "summary": "AI/ML and automation engineering professional with 5+ years of enterprise Guidewire automation experience at PwC and independent work in AI agents, retrieval, developer tooling and systems engineering. Portfolio records include InterviewGuruji, a conversational AI SaaS, a Rust/Tauri desktop AI companion, 66 AI/ML projects, five PyPI package listings and six publication entries. Experience includes technical review, reusable automation products, CI/CD, and mentoring 150+ engineers.",
+  "existing_skills": {
+    "Languages": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "SQL",
+      "HTML",
+      "GOSU",
+      "C",
+      "C++",
+      "JSON",
+      "Rust",
+      "Go",
+      "TypeScript"
+    ],
+    "Insurance & Domain": [
+      "P&C Insurance",
+      "Policy Center",
+      "Billing Center",
+      "Claim Center",
+      "PC/BC/CC",
+      "Insurance"
+    ],
+    "Testing & Automation": [
+      "TestCafe",
+      "Cucumber",
+      "Selenium",
+      "Playwright",
+      "pytest",
+      "TestNG",
+      "QA Testing",
+      "BDD/Gherkin",
+      "API Testing",
+      "Self-Healing Tests",
+      "Visual Regression Testing",
+      "Chaos/Fuzz Testing",
+      "SDLC",
+      "Ignite (Page Objects)"
+    ],
+    "AI/ML & LLM": [
+      "Machine Learning",
+      "NLP",
+      "LLM",
+      "RAG",
+      "Prompt Engineering",
+      "Vector Databases (FAISS)",
+      "JEV (TypeSafe AI)",
+      "Claude API",
+      "MCP (Model Context Protocol)",
+      "Multi-Agent Systems",
+      "Agent Orchestration",
+      "scikit-learn",
+      "PyTorch",
+      "Sentiment Analysis",
+      "Anomaly Detection",
+      "Fraud Detection",
+      "LangGraph",
+      "LangChain",
+      "CrewAI",
+      "AutoGen",
+      "Speechmatics STT",
+      "Deepgram",
+      "AssemblyAI",
+      "Speaker Diarization",
+      "Real-Time Audio Processing",
+      "Whisper STT",
+      "TTS",
+      "Wake Word Detection",
+      "AI Provider Routing",
+      "Symbolic Regression",
+      "Evolutionary Algorithms",
+      "ReAct Agents",
+      "Autonomous Agents",
+      "LLM-as-Judge",
+      "LLM Guardrails",
+      "Knowledge Graphs",
+      "NLP Entity Extraction",
+      "AI Avatar Generation",
+      "Computer Use / RPA",
+      "DSPy",
+      "LlamaIndex",
+      "Ollama",
+      "vLLM",
+      "Hugging Face",
+      "RLHF",
+      "DPO",
+      "LoRA",
+      "Fine-Tuning",
+      "Multimodal AI",
+      "Agentic AI",
+      "Function Calling",
+      "Tool Use",
+      "OpenAI API",
+      "Groq API",
+      "Anthropic SDK"
+    ],
+    "Data & ML Engineering": [
+      "FastAPI",
+      "Flask",
+      "pandas",
+      "ETL/Data Pipelines",
+      "Feature Engineering",
+      "MLOps",
+      "Model Serving",
+      "Stream Processing",
+      "GraphQL",
+      "WebSocket",
+      "PyPI Publishing",
+      "MongoDB",
+      "SQLite",
+      "Parquet",
+      "Streamlit",
+      "OpenTelemetry",
+      "Distributed Tracing",
+      "Event Streaming",
+      "FAISS",
+      "NetworkX",
+      "DuckDB",
+      "pgvector",
+      "Chroma",
+      "Weaviate",
+      "Milvus",
+      "Pinecone",
+      "Redis"
+    ],
+    "CI/CD & DevOps": [
+      "CI/CD",
+      "Git",
+      "GitHub Actions",
+      "Bitbucket",
+      "TeamCity",
+      "Azure DevOps",
+      "Azure Repos",
+      "Docker",
+      "JIRA",
+      "Railway",
+      "Kubernetes",
+      "Terraform",
+      "gRPC",
+      "Tauri Build Pipeline",
+      "Modal",
+      "Ray"
+    ],
+    "Product & Management": [
+      "Product Strategies",
+      "Product Analytics",
+      "Product Roadmap",
+      "Product Prototype",
+      "Product Positioning",
+      "Stakeholder Management",
+      "Team Management",
+      "Agile & Lean Methodologies",
+      "Design Thinking",
+      "SWOT Analysis",
+      "A/B Testing",
+      "MVP & MDP",
+      "Backlog Prioritization",
+      "GTM Strategy",
+      "Conjoint & Cluster Analysis",
+      "Qualitative & Quantitative Analysis"
+    ],
+    "Tools & Platforms": [
+      "VS Code",
+      "IntelliJ",
+      "Git",
+      "Jira & SQL",
+      "Tableau",
+      "REST",
+      "SOAP",
+      "API"
+    ],
+    "Soft Skills": [
+      "Communication",
+      "Problem Solving",
+      "Sales",
+      "Product Positioning"
+    ],
+    "Desktop & Systems": [
+      "Tauri v2",
+      "Electron",
+      "Win32 API (BitBlt)",
+      "WASAPI",
+      "WebView2",
+      "System Tray Apps",
+      "TCP Protocol Design",
+      "Ring Buffer Architecture",
+      "Chrome Extension Dev",
+      "Screen OCR",
+      "Action Recording/Macro Replay",
+      "Global Keyboard Shortcuts",
+      "Multi-Monitor Support",
+      "CSP Compliance"
+    ],
+    "Observability": [
+      "OpenTelemetry",
+      "Distributed Tracing",
+      "Error Tracking",
+      "APM",
+      "LLM Observability",
+      "Token Cost Tracking",
+      "Langfuse",
+      "Helicone",
+      "Weights & Biases",
+      "LLM Monitoring",
+      "Evaluation Frameworks"
+    ],
+    "Real-Time & Audio": [
+      "WASAPI Loopback",
+      "Audio Mixing",
+      "Signal Processing (NumPy)",
+      "WebSocket Streaming",
+      "Real-Time STT",
+      "Speaker Diarization"
+    ]
+  },
+  "ai_skills": {
+    "sentence-transformers": {
+      "name": "sentence-transformers",
+      "count": 4,
+      "category": "NLP & LLM"
+    },
+    "faiss-cpu": {
+      "name": "faiss-cpu",
+      "count": 2,
+      "category": "Vector DB & Search"
+    },
+    "fastapi": {
+      "name": "fastapi",
+      "count": 10,
+      "category": "Web & API"
+    },
+    "uvicorn": {
+      "name": "uvicorn",
+      "count": 8,
+      "category": "Web & API"
+    },
+    "scikit-learn": {
+      "name": "scikit-learn",
+      "count": 17,
+      "category": "Machine Learning"
+    },
+    "numpy": {
+      "name": "numpy",
+      "count": 22,
+      "category": "Data Processing"
+    },
+    "pandas": {
+      "name": "pandas",
+      "count": 13,
+      "category": "Data Processing"
+    },
+    "pydantic": {
+      "name": "pydantic",
+      "count": 23,
+      "category": "Tools & Libraries"
+    },
+    "click": {
+      "name": "click",
+      "count": 18,
+      "category": "Tools & Libraries"
+    },
+    "scipy": {
+      "name": "scipy",
+      "count": 2,
+      "category": "Data Processing"
+    },
+    "umap-learn": {
+      "name": "umap-learn",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "hdbscan": {
+      "name": "hdbscan",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "matplotlib": {
+      "name": "matplotlib",
+      "count": 5,
+      "category": "Visualization"
+    },
+    "rich": {
+      "name": "rich",
+      "count": 9,
+      "category": "Tools & Libraries"
+    },
+    "httpx": {
+      "name": "httpx",
+      "count": 8,
+      "category": "Tools & Libraries"
+    },
+    "nltk": {
+      "name": "nltk",
+      "count": 5,
+      "category": "NLP & LLM"
+    },
+    "nlp": {
+      "name": "NLP",
+      "count": 10,
+      "category": "NLP & LLM"
+    },
+    "text classification": {
+      "name": "Text Classification",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "p&c insurance": {
+      "name": "P&C Insurance",
+      "count": 4,
+      "category": "Domain & Insurance"
+    },
+    "document parsing": {
+      "name": "Document Parsing",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "policy analysis": {
+      "name": "Policy Analysis",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "coverage detection": {
+      "name": "Coverage Detection",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "regex": {
+      "name": "Regex",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "machine learning": {
+      "name": "Machine Learning",
+      "count": 4,
+      "category": "Machine Learning"
+    },
+    "python-multipart": {
+      "name": "python-multipart",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "jinja2": {
+      "name": "jinja2",
+      "count": 9,
+      "category": "Tools & Libraries"
+    },
+    "rag": {
+      "name": "RAG",
+      "count": 4,
+      "category": "NLP & LLM"
+    },
+    "semantic search": {
+      "name": "Semantic Search",
+      "count": 5,
+      "category": "NLP & LLM"
+    },
+    "rest api": {
+      "name": "REST API",
+      "count": 8,
+      "category": "Web & API"
+    },
+    "knowledge management": {
+      "name": "Knowledge Management",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "document upload": {
+      "name": "Document Upload",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "web ui": {
+      "name": "Web UI",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "tf-idf": {
+      "name": "TF-IDF",
+      "count": 3,
+      "category": "Vector DB & Search"
+    },
+    "flask": {
+      "name": "flask",
+      "count": 6,
+      "category": "Web & API"
+    },
+    "classification": {
+      "name": "Classification",
+      "count": 2,
+      "category": "Machine Learning"
+    },
+    "bug tracking": {
+      "name": "Bug Tracking",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "severity prediction": {
+      "name": "Severity Prediction",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "component detection": {
+      "name": "Component Detection",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "requests": {
+      "name": "requests",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "pyyaml": {
+      "name": "pyyaml",
+      "count": 7,
+      "category": "Tools & Libraries"
+    },
+    "colorama": {
+      "name": "colorama",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "api testing": {
+      "name": "API Testing",
+      "count": 3,
+      "category": "Web & API"
+    },
+    "contract testing": {
+      "name": "Contract Testing",
+      "count": 1,
+      "category": "Web & API"
+    },
+    "ci/cd": {
+      "name": "CI/CD",
+      "count": 6,
+      "category": "MLOps & DevOps"
+    },
+    "openapi": {
+      "name": "OpenAPI",
+      "count": 2,
+      "category": "Web & API"
+    },
+    "html reporting": {
+      "name": "HTML Reporting",
+      "count": 3,
+      "category": "Tools & Libraries"
+    },
+    "compliance": {
+      "name": "Compliance",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "test automation": {
+      "name": "Test Automation",
+      "count": 7,
+      "category": "Testing & QA"
+    },
+    "statistical analysis": {
+      "name": "Statistical Analysis",
+      "count": 2,
+      "category": "Tools & Libraries"
+    },
+    "flaky tests": {
+      "name": "Flaky Tests",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "quarantine strategy": {
+      "name": "Quarantine Strategy",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "root cause analysis": {
+      "name": "Root Cause Analysis",
+      "count": 2,
+      "category": "Tools & Libraries"
+    },
+    "bdd": {
+      "name": "BDD",
+      "count": 2,
+      "category": "Testing & QA"
+    },
+    "agile": {
+      "name": "Agile",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "gherkin": {
+      "name": "Gherkin",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "cucumber": {
+      "name": "Cucumber",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "requirements analysis": {
+      "name": "Requirements Analysis",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "user stories": {
+      "name": "User Stories",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "pillow": {
+      "name": "Pillow",
+      "count": 2,
+      "category": "Computer Vision"
+    },
+    "scikit-image": {
+      "name": "scikit-image",
+      "count": 1,
+      "category": "Computer Vision"
+    },
+    "computer vision": {
+      "name": "Computer Vision",
+      "count": 2,
+      "category": "Computer Vision"
+    },
+    "image processing": {
+      "name": "Image Processing",
+      "count": 1,
+      "category": "Computer Vision"
+    },
+    "visual testing": {
+      "name": "Visual Testing",
+      "count": 1,
+      "category": "Computer Vision"
+    },
+    "regression testing": {
+      "name": "Regression Testing",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "layout detection": {
+      "name": "Layout Detection",
+      "count": 1,
+      "category": "Computer Vision"
+    },
+    "screenshot analysis": {
+      "name": "Screenshot Analysis",
+      "count": 2,
+      "category": "Computer Vision"
+    },
+    "beautifulsoup4": {
+      "name": "beautifulsoup4",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "ui automation": {
+      "name": "UI Automation",
+      "count": 3,
+      "category": "Testing & QA"
+    },
+    "self-healing tests": {
+      "name": "Self-Healing Tests",
+      "count": 2,
+      "category": "Testing & QA"
+    },
+    "dom analysis": {
+      "name": "DOM Analysis",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "selector generation": {
+      "name": "Selector Generation",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "selenium": {
+      "name": "Selenium",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "fallback strategy": {
+      "name": "Fallback Strategy",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "torch": {
+      "name": "torch",
+      "count": 2,
+      "category": "Machine Learning"
+    },
+    "ai agents": {
+      "name": "AI Agents",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "graph architecture": {
+      "name": "Graph Architecture",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "semantic routing": {
+      "name": "Semantic Routing",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "embeddings": {
+      "name": "Embeddings",
+      "count": 3,
+      "category": "NLP & LLM"
+    },
+    "state persistence": {
+      "name": "State Persistence",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "playwright": {
+      "name": "playwright",
+      "count": 3,
+      "category": "Tools & Libraries"
+    },
+    "code generation": {
+      "name": "Code Generation",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "e2e testing": {
+      "name": "E2E Testing",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "script generation": {
+      "name": "Script Generation",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "faiss": {
+      "name": "FAISS",
+      "count": 1,
+      "category": "Vector DB & Search"
+    },
+    "anthropic claude": {
+      "name": "Anthropic Claude",
+      "count": 2,
+      "category": "NLP & LLM"
+    },
+    "javascript": {
+      "name": "JavaScript",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "vector search": {
+      "name": "Vector Search",
+      "count": 3,
+      "category": "Vector DB & Search"
+    },
+    "llm": {
+      "name": "LLM",
+      "count": 4,
+      "category": "NLP & LLM"
+    },
+    "document processing": {
+      "name": "Document Processing",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "chromadb": {
+      "name": "ChromaDB",
+      "count": 1,
+      "category": "Vector DB & Search"
+    },
+    "nvidia nim": {
+      "name": "NVIDIA NIM",
+      "count": 3,
+      "category": "NLP & LLM"
+    },
+    "llama 3.1": {
+      "name": "Llama 3.1",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "behave (bdd)": {
+      "name": "behave (BDD)",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "onnx": {
+      "name": "ONNX",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "llm evaluation": {
+      "name": "LLM Evaluation",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "ai safety": {
+      "name": "AI Safety",
+      "count": 2,
+      "category": "AI & Agents"
+    },
+    "llm-as-judge": {
+      "name": "LLM-as-Judge",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "nemotron-120b": {
+      "name": "Nemotron-120B",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "llama 3.2": {
+      "name": "Llama 3.2",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "docker": {
+      "name": "Docker",
+      "count": 2,
+      "category": "MLOps & DevOps"
+    },
+    "autonomous agents": {
+      "name": "Autonomous Agents",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "accessibility testing": {
+      "name": "Accessibility Testing",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "bug detection": {
+      "name": "Bug Detection",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "web scraping": {
+      "name": "Web Scraping",
+      "count": 2,
+      "category": "Tools & Libraries"
+    },
+    "beautiful soup": {
+      "name": "Beautiful Soup",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "sqlite fts5": {
+      "name": "SQLite FTS5",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "full-text search": {
+      "name": "Full-Text Search",
+      "count": 1,
+      "category": "Vector DB & Search"
+    },
+    "content classification": {
+      "name": "Content Classification",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "auto-tagging": {
+      "name": "Auto-Tagging",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "cosine similarity": {
+      "name": "Cosine Similarity",
+      "count": 2,
+      "category": "Vector DB & Search"
+    },
+    "pdfplumber": {
+      "name": "pdfplumber",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "python-docx": {
+      "name": "python-docx",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "ats optimization": {
+      "name": "ATS Optimization",
+      "count": 1,
+      "category": "Domain & Insurance"
+    },
+    "pdf processing": {
+      "name": "PDF Processing",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "keyword analysis": {
+      "name": "Keyword Analysis",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "multi-provider llm": {
+      "name": "Multi-Provider LLM",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "python": {
+      "name": "Python",
+      "count": 2,
+      "category": "Tools & Libraries"
+    },
+    "llm api": {
+      "name": "LLM API",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "text summarization": {
+      "name": "Text Summarization",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "prompt engineering": {
+      "name": "Prompt Engineering",
+      "count": 2,
+      "category": "NLP & LLM"
+    },
+    "action items": {
+      "name": "Action Items",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "decision extraction": {
+      "name": "Decision Extraction",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "meeting notes": {
+      "name": "Meeting Notes",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "streamlit": {
+      "name": "Streamlit",
+      "count": 1,
+      "category": "Web & API"
+    },
+    "zerodha kite connect": {
+      "name": "Zerodha Kite Connect",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "alpaca api": {
+      "name": "Alpaca API",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "sqlite": {
+      "name": "SQLite",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "algorithmic trading": {
+      "name": "Algorithmic Trading",
+      "count": 1,
+      "category": "Domain & Insurance"
+    },
+    "dashboard": {
+      "name": "Dashboard",
+      "count": 2,
+      "category": "Visualization"
+    },
+    "financial analysis": {
+      "name": "Financial Analysis",
+      "count": 1,
+      "category": "Domain & Insurance"
+    },
+    "paper trading": {
+      "name": "Paper Trading",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "live trading": {
+      "name": "Live Trading",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "nse": {
+      "name": "NSE",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "us markets": {
+      "name": "US Markets",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "seaborn": {
+      "name": "seaborn",
+      "count": 2,
+      "category": "Visualization"
+    },
+    "recommendation systems": {
+      "name": "Recommendation Systems",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "sentiment analysis": {
+      "name": "Sentiment Analysis",
+      "count": 2,
+      "category": "NLP & LLM"
+    },
+    "data visualization": {
+      "name": "Data Visualization",
+      "count": 2,
+      "category": "Visualization"
+    },
+    "k-means clustering": {
+      "name": "K-Means Clustering",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "text analytics": {
+      "name": "Text Analytics",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "jaccard distance": {
+      "name": "Jaccard Distance",
+      "count": 1,
+      "category": "Vector DB & Search"
+    },
+    "batch processing": {
+      "name": "Batch Processing",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "data generation": {
+      "name": "Data Generation",
+      "count": 2,
+      "category": "Data Processing"
+    },
+    "boundary value analysis": {
+      "name": "Boundary Value Analysis",
+      "count": 2,
+      "category": "Machine Learning"
+    },
+    "negative testing": {
+      "name": "Negative Testing",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "schema design": {
+      "name": "Schema Design",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "chaos engineering": {
+      "name": "Chaos Engineering",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "fuzz testing": {
+      "name": "Fuzz Testing",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "property-based testing": {
+      "name": "Property-Based Testing",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "concurrent testing": {
+      "name": "Concurrent Testing",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "boundary testing": {
+      "name": "Boundary Testing",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "security testing": {
+      "name": "Security Testing",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "networkx": {
+      "name": "networkx",
+      "count": 2,
+      "category": "Tools & Libraries"
+    },
+    "workflow orchestration": {
+      "name": "Workflow Orchestration",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "dag": {
+      "name": "DAG",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "parallel computing": {
+      "name": "Parallel Computing",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "task scheduling": {
+      "name": "Task Scheduling",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "state management": {
+      "name": "State Management",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "retry logic": {
+      "name": "Retry Logic",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "topological sort": {
+      "name": "Topological Sort",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "data quality": {
+      "name": "Data Quality",
+      "count": 2,
+      "category": "Data Processing"
+    },
+    "data engineering": {
+      "name": "Data Engineering",
+      "count": 3,
+      "category": "Data Processing"
+    },
+    "anomaly detection": {
+      "name": "Anomaly Detection",
+      "count": 3,
+      "category": "Machine Learning"
+    },
+    "ks test": {
+      "name": "KS Test",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "trend tracking": {
+      "name": "Trend Tracking",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "etl": {
+      "name": "ETL",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "data pipelines": {
+      "name": "Data Pipelines",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "schema inference": {
+      "name": "Schema Inference",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "data profiling": {
+      "name": "Data Profiling",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "declarative programming": {
+      "name": "Declarative Programming",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "open source": {
+      "name": "Open Source",
+      "count": 5,
+      "category": "Tools & Libraries"
+    },
+    "hybrid search": {
+      "name": "Hybrid Search",
+      "count": 1,
+      "category": "Vector DB & Search"
+    },
+    "bm25": {
+      "name": "BM25",
+      "count": 1,
+      "category": "Vector DB & Search"
+    },
+    "chunking strategies": {
+      "name": "Chunking Strategies",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "stream processing": {
+      "name": "Stream Processing",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "event-driven architecture": {
+      "name": "Event-Driven Architecture",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "real-time systems": {
+      "name": "Real-Time Systems",
+      "count": 2,
+      "category": "Infrastructure & Systems"
+    },
+    "feature engineering": {
+      "name": "Feature Engineering",
+      "count": 2,
+      "category": "Machine Learning"
+    },
+    "pub/sub": {
+      "name": "Pub/Sub",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "async programming": {
+      "name": "Async Programming",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "window aggregation": {
+      "name": "Window Aggregation",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "online prediction": {
+      "name": "Online Prediction",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "dead letter queue": {
+      "name": "Dead Letter Queue",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "pyarrow": {
+      "name": "pyarrow",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "mlops": {
+      "name": "MLOps",
+      "count": 3,
+      "category": "MLOps & DevOps"
+    },
+    "drift detection": {
+      "name": "Drift Detection",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "versioning": {
+      "name": "Versioning",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "point-in-time joins": {
+      "name": "Point-in-Time Joins",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "feature store": {
+      "name": "Feature Store",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "strawberry-graphql": {
+      "name": "strawberry-graphql",
+      "count": 1,
+      "category": "Web & API"
+    },
+    "graphql": {
+      "name": "GraphQL",
+      "count": 1,
+      "category": "Web & API"
+    },
+    "api gateway": {
+      "name": "API Gateway",
+      "count": 1,
+      "category": "Web & API"
+    },
+    "caching": {
+      "name": "Caching",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "rate limiting": {
+      "name": "Rate Limiting",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "microservices": {
+      "name": "Microservices",
+      "count": 2,
+      "category": "Web & API"
+    },
+    "model routing": {
+      "name": "Model Routing",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "request batching": {
+      "name": "Request Batching",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "strawberry graphql": {
+      "name": "Strawberry GraphQL",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "knowledge graphs": {
+      "name": "Knowledge Graphs",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "entity extraction": {
+      "name": "Entity Extraction",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "graph algorithms": {
+      "name": "Graph Algorithms",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "pagerank": {
+      "name": "PageRank",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "relationship extraction": {
+      "name": "Relationship Extraction",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "text mining": {
+      "name": "Text Mining",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "log analysis": {
+      "name": "Log Analysis",
+      "count": 1,
+      "category": "MLOps & DevOps"
+    },
+    "observability": {
+      "name": "Observability",
+      "count": 1,
+      "category": "MLOps & DevOps"
+    },
+    "incident response": {
+      "name": "Incident Response",
+      "count": 1,
+      "category": "MLOps & DevOps"
+    },
+    "clustering": {
+      "name": "Clustering",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "experiment tracking": {
+      "name": "Experiment Tracking",
+      "count": 1,
+      "category": "MLOps & DevOps"
+    },
+    "metrics": {
+      "name": "Metrics",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "hyperparameter tuning": {
+      "name": "Hyperparameter Tuning",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "csv export": {
+      "name": "CSV Export",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "multi-agent systems": {
+      "name": "Multi-Agent Systems",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "code review": {
+      "name": "Code Review",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "static analysis": {
+      "name": "Static Analysis",
+      "count": 2,
+      "category": "Testing & QA"
+    },
+    "software architecture": {
+      "name": "Software Architecture",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "message passing": {
+      "name": "Message Passing",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "security analysis": {
+      "name": "Security Analysis",
+      "count": 2,
+      "category": "Testing & QA"
+    },
+    "performance analysis": {
+      "name": "Performance Analysis",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "agent orchestration": {
+      "name": "Agent Orchestration",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "data validation": {
+      "name": "Data Validation",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "pii detection": {
+      "name": "PII Detection",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "toxicity detection": {
+      "name": "Toxicity Detection",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "schema validation": {
+      "name": "Schema Validation",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "guardrails": {
+      "name": "Guardrails",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "websockets": {
+      "name": "websockets",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "model serving": {
+      "name": "Model Serving",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "a/b testing": {
+      "name": "A/B Testing",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "websocket": {
+      "name": "WebSocket",
+      "count": 1,
+      "category": "Web & API"
+    },
+    "hot reload": {
+      "name": "Hot Reload",
+      "count": 1,
+      "category": "MLOps & DevOps"
+    },
+    "feature cache": {
+      "name": "Feature Cache",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "health monitoring": {
+      "name": "Health Monitoring",
+      "count": 1,
+      "category": "MLOps & DevOps"
+    },
+    "streaming": {
+      "name": "Streaming",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "test generation": {
+      "name": "Test Generation",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "code analysis": {
+      "name": "Code Analysis",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "ast parsing": {
+      "name": "AST Parsing",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "equivalence partitioning": {
+      "name": "Equivalence Partitioning",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "coverage analysis": {
+      "name": "Coverage Analysis",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "code quality": {
+      "name": "Code Quality",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "guidewire": {
+      "name": "Guidewire",
+      "count": 2,
+      "category": "Domain & Insurance"
+    },
+    "gosu": {
+      "name": "GOSU",
+      "count": 1,
+      "category": "Domain & Insurance"
+    },
+    "linting": {
+      "name": "Linting",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "fraud detection": {
+      "name": "Fraud Detection",
+      "count": 1,
+      "category": "Domain & Insurance"
+    },
+    "prediction": {
+      "name": "Prediction",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "reserve estimation": {
+      "name": "Reserve Estimation",
+      "count": 1,
+      "category": "Domain & Insurance"
+    },
+    "isolation forest": {
+      "name": "Isolation Forest",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "faker": {
+      "name": "faker",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "test data management": {
+      "name": "Test Data Management",
+      "count": 1,
+      "category": "Testing & QA"
+    },
+    "domain rules": {
+      "name": "Domain Rules",
+      "count": 1,
+      "category": "Domain & Insurance"
+    },
+    "json": {
+      "name": "JSON",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "csv": {
+      "name": "CSV",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "xml": {
+      "name": "XML",
+      "count": 1,
+      "category": "Data Processing"
+    },
+    "mcp": {
+      "name": "mcp",
+      "count": 2,
+      "category": "AI & Agents"
+    },
+    "model context protocol": {
+      "name": "Model Context Protocol",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "ai tool integration": {
+      "name": "AI Tool Integration",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "claude api": {
+      "name": "Claude API",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "qa automation": {
+      "name": "QA Automation",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "voice assistant": {
+      "name": "Voice Assistant",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "desktop automation": {
+      "name": "Desktop Automation",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "speech recognition": {
+      "name": "Speech Recognition",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "bezier curves": {
+      "name": "Bezier Curves",
+      "count": 1,
+      "category": "Infrastructure & Systems"
+    },
+    "ai assistant": {
+      "name": "AI Assistant",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "screen capture": {
+      "name": "Screen Capture",
+      "count": 1,
+      "category": "Computer Vision"
+    },
+    "transformers": {
+      "name": "transformers",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "zero-shot classification": {
+      "name": "Zero-Shot Classification",
+      "count": 1,
+      "category": "NLP & LLM"
+    },
+    "team analytics": {
+      "name": "Team Analytics",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "speaker analysis": {
+      "name": "Speaker Analysis",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "deep learning": {
+      "name": "Deep Learning",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "typesafe-sdk": {
+      "name": "typesafe-sdk",
+      "count": 1,
+      "category": "Tools & Libraries"
+    },
+    "reinforcement learning": {
+      "name": "Reinforcement Learning",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "gymnasium": {
+      "name": "Gymnasium (OpenAI Gym)",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "agent benchmarking": {
+      "name": "Agent Benchmarking",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "reward shaping": {
+      "name": "Reward Shaping",
+      "count": 1,
+      "category": "Machine Learning"
+    },
+    "langgraph": {
+      "name": "LangGraph",
+      "count": 2,
+      "category": "AI & Agents"
+    },
+    "langchain": {
+      "name": "LangChain",
+      "count": 2,
+      "category": "AI & Agents"
+    },
+    "ragas": {
+      "name": "RAGAS Evaluation",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "conversational memory": {
+      "name": "Conversational Memory",
+      "count": 1,
+      "category": "AI & Agents"
+    },
+    "self-querying retrieval": {
+      "name": "Self-Querying Retrieval",
+      "count": 1,
+      "category": "NLP & LLM"
+    }
+  },
+  "ai_stats": {
+    "total_projects": 66,
+    "total_tests_passed": 862,
+    "categories_covered": [
+      "agentic-ai",
+      "ai-infrastructure",
+      "ai-ml",
+      "ai-safety",
+      "api-ai-service",
+      "api-design",
+      "automation",
+      "data-engineering",
+      "desktop-ai",
+      "feature-store",
+      "guardrails",
+      "infrastructure",
+      "knowledge-graph",
+      "llm-tools",
+      "machine-learning",
+      "mcp",
+      "mlops",
+      "model-serving",
+      "multi-agent",
+      "nlp",
+      "observability",
+      "qa-ai-automation",
+      "rag",
+      "real-time-ai",
+      "recommendation-system",
+      "systems",
+      "vector-search",
+      "workflow-orchestration"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Executive Product Management (eMDP)",
+      "institution": "IIM Kozhikode",
+      "location": "Remote",
+      "period": "09/2023 - 06/2024",
+      "highlights": [
+        "Overall scored 92% in this program, where I worked on 30+ real world product management applications",
+        "Capstone project: Enhancing ACKO's Car Insurance Market Penetration in Rural India (see Projects section)"
+      ]
+    },
+    {
+      "degree": "B.Tech in Information Technology",
+      "institution": "SRM Institute of Science & Technology",
+      "location": "Chennai",
+      "period": "07/2017 - 05/2021",
+      "highlights": [
+        "GPA 8/10, First Class with Distinction, in top 10% of IT batch with 33.34% Scholarship (due to top 4% in SRMJEE) for B.Tech",
+        "Major project to recognize genres from tv posters with Deep learning (CNN, VCG) and got O+ with acknowledgement from HOD"
+      ]
+    }
+  ],
+  "internships": [
+    {
+      "title": "Business Development Executive",
+      "company": "InCampus Pvt. Ltd.",
+      "location": "Delhi",
+      "period": "05/2020 - 09/2020",
+      "highlights": [
+        "Led a cross-functional team of 5 Associates, found 20 Prospects and set a regional record for organization",
+        "Daily identified and Nurtured the Clients via cold calling/Mail, B2B and Created brand awareness in 50 universities"
+      ]
+    },
+    {
+      "title": "Chatbot Developer",
+      "company": "Cognisun Inc. Pvt. Ltd.",
+      "location": "Ahmedabad",
+      "period": "06/2019 - 07/2019",
+      "highlights": [
+        "Learned SQL, JavaScript, Google Dialog-flow, showed 10 real time deliverables within 1 month, Got recognition from CTO",
+        "Developed 3 chat-bots for diverse industries like pizza delivery, hair salon, real estate, And improved revenue of firm by 10%"
+      ]
+    }
+  ],
+  "volunteer_experience": [
+    {
+      "title": "Quality Analyst",
+      "company": "Zed Digital",
+      "location": "Chennai",
+      "period": "01/2020 - 02/2020",
+      "highlights": [
+        "Assessed quality of application using UAT, provided approval for usability, Got appreciation from president"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Enhancing ACKO's Car Insurance Market Penetration in Rural India",
+      "association": "IIMK MDP (Management Development Programme) - Indian Institute of Management Kozhikode",
+      "period": "04/2024 - 07/2024",
+      "description": "Undertook a comprehensive analysis to address significant challenges faced by ACKO Technology and Services Pvt Ltd. Combined both qualitative and quantitative research methodologies - conducted a survey of 200 respondents and 15 individuals for 30 product profiles to gather data on customer experience and pricing sensitivity. Applied advanced analytical techniques such as Linear Regression, Conjoint Analysis and other product analytics tactics to uncover key factors affecting customer satisfaction, pricing sensitivity, and brand recognition in rural areas. Employed Agile, Lean, and Design Thinking methodologies to guide iteration of product features. Brought three years of experience as a Technical Consultant for US insurance companies with knowledge in insurance and digital solutions."
+    }
+  ],
+  "certifications": [
+    "Certified Partner Specialist - Gemini Enterprise Agent Development (Google, 2026)",
+    "Evaluate and Improve Agent Development Kit Agents (Google, 2026)",
+    "Digital Product Management - University of Virginia, Darden School of Business (2021)",
+    "Foundations of Project Management - Google (2021)",
+    "Guidewire Certified Associate - InsuranceSuite Analyst (2021)",
+    "Introduction to Public Speaking - University of Washington (2021)",
+    "Effective Business Presentations with PowerPoint - Coursera (2021)",
+    "Human Centered Design - PwC (2022)",
+    "Digital Acumen - PwC (2022)",
+    "Guidewire InsuranceSuite Analyst - Aspen New Features",
+    "Guidewire InsuranceSuite Analyst - Banff New Features",
+    "Guidewire InsuranceSuite Analyst - Cortina New Features",
+    "Guidewire InsuranceSuite Analyst - Dobson New Features",
+    "Guidewire InsuranceSuite Analyst - Elysian New Features",
+    "Guidewire InsuranceSuite Analyst - Flaine New Features",
+    "Guidewire InsuranceSuite Analyst - Garmisch New Features",
+    "Guidewire InsuranceSuite Analyst - Hakuba New Features",
+    "Guidewire InsuranceSuite Analyst - Innsbruck New Features",
+    "Guidewire InsuranceSuite Analyst - Jasper New Features",
+    "Guidewire InsuranceSuite Analyst - Kufri New Features",
+    "Guidewire InsuranceSuite Analyst - Las Lenas New Features",
+    "Guidewire InsuranceSuite Analyst - Niesco New Features",
+    "Policy Center Business Analyst - Aspen New Features",
+    "Billing Center Business Analyst - Aspen New Features",
+    "Guidewire Quality Analyst Basics",
+    "Guidewire Surepath Overview",
+    "InsuranceSuite Implementation Tools",
+    "Business Etiquette: Phone, Email, and Text - LinkedIn (2022)",
+    "Getting Things Done - LinkedIn (2022)",
+    "Branding Your Authentic Self - LinkedIn (2022)",
+    "Taking Charge of Your Career - LinkedIn (2022)",
+    "How to Create a Career You Love - LinkedIn (2022)",
+    "Mastering Self-Motivation - LinkedIn (2022)",
+    "Developing a Learning Mindset - LinkedIn (2022)",
+    "Communicating with Confidence - LinkedIn (2022)",
+    "Asking for Feedback as an Employee - LinkedIn (2022)",
+    "Remote Work Foundations - LinkedIn (2022)",
+    "Tips for Working Remotely - LinkedIn (2022)",
+    "Effective Listening - LinkedIn (2021)",
+    "How to Ask Productive Questions - LinkedIn (2021)",
+    "Interpersonal Communication - LinkedIn (2021)",
+    "Communication Foundations - LinkedIn (2021)"
+  ],
+  "publications": [
+    {
+      "title": "BDD-Driven Evaluation of RAG Systems in Regulated Industries: An LLM-as-Judge Framework for Insurance Document Q&A",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23085303",
+      "url": "https://doi.org/10.5281/zenodo.23085303",
+      "topics": [
+        "RAG evaluation",
+        "LLM-as-judge",
+        "BDD testing",
+        "insurance AI",
+        "hallucination detection"
+      ]
+    },
+    {
+      "title": "Semantic Drift Sentinel: Multi-Metric Embedding Distribution Monitoring for Production ML Systems",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23085562",
+      "url": "https://doi.org/10.5281/zenodo.23085562",
+      "topics": [
+        "data drift detection",
+        "embedding monitoring",
+        "MLOps",
+        "MMD",
+        "HDBSCAN"
+      ]
+    },
+    {
+      "title": "Domain-Specific MCP Servers: Bridging AI Assistants and Enterprise QA Tooling Through Model Context Protocol",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23104266",
+      "url": "https://doi.org/10.5281/zenodo.23104266",
+      "topics": [
+        "Model Context Protocol",
+        "MCP",
+        "AI tooling",
+        "agentic automation",
+        "domain-specific AI"
+      ]
+    },
+    {
+      "title": "Specialized Multi-Agent Systems for Automated Code Review: Decomposing Quality Concerns Through Agent Collaboration",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23104361",
+      "url": "https://doi.org/10.5281/zenodo.23104361",
+      "topics": [
+        "multi-agent systems",
+        "automated code review",
+        "static analysis",
+        "software quality"
+      ]
+    },
+    {
+      "title": "PromptGuard: A Modular Framework for LLM Output Safety Validation in Production Systems",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23104389",
+      "url": "https://doi.org/10.5281/zenodo.23104389",
+      "topics": [
+        "LLM safety",
+        "guardrails",
+        "PII detection",
+        "hallucination detection",
+        "toxicity filtering"
+      ]
+    },
+    {
+      "title": "Self-Healing UI Test Automation via Multi-Strategy ML-Based Selector Recovery",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23104397",
+      "url": "https://doi.org/10.5281/zenodo.23104397",
+      "topics": [
+        "self-healing tests",
+        "UI automation",
+        "selector recovery",
+        "ML classification",
+        "Playwright"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Guidewire Consultant - Automation QA",
+      "company": "PwC Acceleration Centers",
+      "location": "Bangalore",
+      "period": "08/2021 - Present",
+      "highlights": [
+        "Automation framework development: Designed and built two JavaScript, data-driven automation SaaS testing products using TestCafe and JSON-based test data; led a 20-person team through the full product roadmap; served as Primary Technical Reviewer for all Pull Requests; defined automation coding standards, review checklists, and PR templates adopted across the team",
+        "GTUI technical execution: Built and customized the GTUI automation testing product for a major US-based Guidewire client on PolicyCenter; extended the framework with new functionality for complex end-to-end and regression scenarios across web and API layers",
+        "Framework engineering: Identified and closed 10+ critical framework gaps spanning reporting, data-driven capability, logger functionality, and synchronization, improving overall automation system performance by 40% and raising test success rate from 40% to 96% on the most complex product line",
+        "Test coverage & delivery: Authored and maintained 1,000+ test cases and 30,000+ lines of JavaScript automation code across 100+ PolicyCenter user stories, reducing production bugs by 30% while participating in all Scrum ceremonies",
+        "CI/CD & version control: Integrated automated regression and smoke suites into TeamCity and Azure DevOps (Azure Repos) pipelines running on containerized (Docker) build agents, using Git and Bitbucket for version control and code review, and JIRA to track quality and defect metrics",
+        "Page Object generation: Used Ignite to generate and refine Page Objects, then extended them with custom JavaScript functions to cover complex end-to-end and regression scenarios across web and API layers",
+        "Execution & stability: Executed and debugged automation runs, distinguishing application defects from script issues, and proactively fixed and refactored flaky tests to keep the suite stable over time",
+        "BDD/requirements translation: Used Cucumber to translate Gherkin/BDD-style requirements into maintainable, reusable automated test suites across PolicyCenter, BillingCenter, and ClaimCenter",
+        "Domain breadth: Automated and tested 15+ personal, commercial, and health insurance lines including Workers' Compensation, Auto, Homeowners, Farmowners, Commercial Package Liability, Businessowners, Boat, Healthcare, and Life Sciences products",
+        "QA operations & release safety: Drove automated smoke and regression test execution, production-support validation, and UAT support; automation suites caught release-blocking defects during production releases, preventing client-facing incidents and reducing defect leakage to production",
+        "Analytics & reporting: Built test intelligence dashboards tracking coverage trends, defect density, and automation ROI metrics; analyzed test execution data to identify patterns and prioritize test maintenance",
+        "Go-Live documentation: With a project manager mindset, distilled a 2-year project into a comprehensive article for partners within 2 months, selected for Go-Live",
+        "Process improvement: Drove 25+ business process improvements and 10+ integrations for PolicyCenter, delivering measurable efficiency gains",
+        "Compliance & audit: Test execution evidence and traceability reports used for regulatory compliance and client audit requirements across P&C insurance lines",
+        "Recognition: Promoted to Senior Associate; consistently rated 'Above & Beyond' across performance cycles; Guidewire Insurance Suite Analyst Associate Certified"
+      ]
+    },
+    {
+      "title": "Subject Matter Expert - Automation & AI Center of Excellence (Additional Responsibility)",
+      "company": "PwC Acceleration Centers",
+      "location": "Bangalore",
+      "period": "04/2022 - Present",
+      "highlights": [
+        "Innovation SME appointment: Appointed Subject Matter Expert in PwC's Center of Excellence for Automation and Innovation, driving firm-wide strategy for AI-powered QA solutions, intelligent test automation, and ML-driven quality engineering for insurance delivery teams",
+        "GTUI asset leadership: Led GTUI automation asset creation from the ground up for a major US-based Guidewire client on PolicyCenter, earning commendation from partners, managing directors, and client stakeholders, contributing to 3 subsequent business wins; generated over $3M in revenue and sold to 15 clients; framework adopted firm-wide as a reusable accelerator across multiple engagements",
+        "Gen AI innovation: Top 10 finalist in firm-wide Gen AI innovation challenge for AI-powered test data generation using ChatPwC; championed LLM-assisted requirement analysis, test case generation, and defect prediction across delivery teams",
+        "Enablement & scale: Trained 150+ engineers across 3 global locations on automation frameworks and AI-powered testing tools, driving 30% increase in product adoption; delivered 15+ sales and technical demos to enterprise clients; managed 10+ stakeholders using Lean and Design Thinking, reducing development time by 40%; automation adoption reduced manual testing headcount, delivering measurable cost savings to clients"
+      ]
+    },
+    {
+      "title": "Business Development Executive Trainee",
+      "company": "K12 Techno Services",
+      "location": "Bangalore",
+      "period": "03/2021 - 06/2021",
+      "highlights": [
+        "Brought $1,000 worth of new digital business and set a record for employer's new education-based digital business unit (AOL)",
+        "Managed up to 100 calls daily, with duties including helping customers sign up, customer retention rates as academic consultant",
+        "Worked to ensure a positive, hassle-free customer experience as a result shown 83% customer retention rate and got recognition from sales head for quality customer service"
+      ]
+    },
+    {
+      "title": "CTO & Technology Lead",
+      "title_variants": {
+        "fde": "Forward Deployed Engineer & Co-founder",
+        "startup": "CTO & Co-founder",
+        "founding": "Founding Engineer & CTO",
+        "enterprise": "Technical Consultant",
+        "ai": "AI Consultant & Technology Lead",
+        "ai_consultant": "AI Consultant & Co-founder",
+        "default": "CTO & Technology Lead"
+      },
+      "company": "Pramukh Jewellers",
+      "location": "Himatnagar",
+      "period": "07/2022 - Present",
+      "employee_count": "3000+",
+      "is_bullet_bank": true,
+      "highlights": [
+        "Managed cloud infrastructure (GCP) for hosting business applications, websites, and internal tools — ensuring high availability for business-critical systems",
+        "Developed and deployed customer-facing applications and internal business tools across web, mobile, and desktop platforms",
+        "Built and maintained business web presence, e-commerce integrations, Instagram page, and SEO optimization driving customer acquisition",
+        "Streamlined business operations across multiple departments with process automation and digital transformation initiatives",
+        "Evaluated and managed technology vendors, negotiated contracts, and oversaw system integrations across the organization",
+        "Defined technology roadmap and digital transformation strategy for the organization — transitioning from manual ledger-based operations to fully digital",
+        "Managed IT infrastructure, security policies, device management, and business continuity planning",
+        "Architected containerized deployments with CI/CD pipelines and monitoring — ensuring reliable delivery of business applications",
+        "Directed technology strategy and vendor evaluation for AI/ML tooling, cloud providers, and enterprise software"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "title": "Semantic Drift Sentinel: Real-Time Embedding Space Monitor for Production ML Models",
+      "folder": "semantic-drift-sentinel",
+      "category": "mlops",
+      "difficulty": "advanced",
+      "description": "A production-grade MLOps tool that continuously monitors the semantic drift of input data by comparing live embedding distributions against a reference baseline using statistical divergence metrics an",
+      "tech_stack": [
+        "sentence-transformers",
+        "faiss-cpu",
+        "fastapi",
+        "uvicorn",
+        "scikit-learn",
+        "numpy",
+        "pandas",
+        "pydantic",
+        "click",
+        "scipy",
+        "umap-learn",
+        "hdbscan",
+        "matplotlib",
+        "rich",
+        "httpx"
+      ],
+      "features": [
+        "Baseline embedding fingerprinting using sentence-transformers with FAISS index for efficient nearest-neighbor drift scoring",
+        "Multi-metric drift detection: Maximum Mean Discrepancy (MMD), Wasserstein distance, and centroid cosine shift computed over sliding windows",
+        "Unsupervised cluster-level forensics using HDBSCAN to identify which semantic clusters are new, vanishing, or shifting"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "insurance document analyzer",
+      "folder": "insurance-document-analyzer",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "NLP-powered insurance document analyzer that extracts clauses, exclusions, and coverage details from P&C policy text. Combines regex pattern matching, NLTK tokenization, and scikit-learn text classification to parse domain-specific terminology and flag risk indicators across multiple insurance lines.",
+      "tech_stack": [
+        "nltk",
+        "scikit-learn",
+        "numpy",
+        "pytest",
+        "NLP",
+        "Text Classification",
+        "P&C Insurance",
+        "Document Parsing",
+        "Policy Analysis",
+        "Coverage Detection",
+        "Regex",
+        "Machine Learning"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/insurance-document-analyzer"
+    },
+    {
+      "title": "rag qa knowledge base",
+      "folder": "rag-qa-knowledge-base",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "QA documentation retrieval using TF-IDF vectorization and cosine similarity, exposed through a FastAPI application.",
+      "tech_stack": [
+        "fastapi",
+        "uvicorn",
+        "python-multipart",
+        "jinja2",
+        "scikit-learn",
+        "numpy",
+        "pytest",
+        "httpx",
+        "RAG",
+        "Semantic Search",
+        "REST API",
+        "Knowledge Management",
+        "Document Upload",
+        "Web UI",
+        "TF-IDF"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/rag-qa-knowledge-base"
+    },
+    {
+      "title": "ai bug triager",
+      "folder": "ai-bug-triager",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Machine learning-powered bug triage system that classifies defect reports by severity, category, and affected component using NLP feature extraction and multi-label classification. Serves predictions through a Flask REST API, reducing manual triage overhead in CI/CD workflows and accelerating defect resolution cycles.",
+      "tech_stack": [
+        "scikit-learn",
+        "flask",
+        "numpy",
+        "pytest",
+        "Machine Learning",
+        "Classification",
+        "NLP",
+        "REST API",
+        "Bug Tracking",
+        "Severity Prediction",
+        "Component Detection"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/ai-bug-triager"
+    },
+    {
+      "title": "ai api contract validator",
+      "folder": "ai-api-contract-validator",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Automated REST API contract testing tool that generates and executes test cases from OpenAPI/Swagger specifications. Validates response schemas, status codes, and timing against the spec, producing self-contained HTML compliance reports with pass/fail metrics for CI/CD pipeline integration.",
+      "tech_stack": [
+        "requests",
+        "pyyaml",
+        "pytest",
+        "pytest-cov",
+        "colorama",
+        "API Testing",
+        "Contract Testing",
+        "REST API",
+        "CI/CD",
+        "OpenAPI",
+        "HTML Reporting",
+        "Compliance"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/ai-api-contract-validator"
+    },
+    {
+      "title": "flaky test detector",
+      "folder": "flaky-test-detector",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Machine learning-powered flaky test detection using statistical analysis and pattern clustering. Scores test reliability from CI/CD run history, recommends quarantine strategies, and identifies root cause patterns to improve test suite stability and reduce false failures in continuous integration pipelines.",
+      "tech_stack": [
+        "numpy",
+        "scikit-learn",
+        "pytest",
+        "Test Automation",
+        "Statistical Analysis",
+        "CI/CD",
+        "Flaky Tests",
+        "Quarantine Strategy",
+        "Root Cause Analysis"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/flaky-test-detector"
+    },
+    {
+      "title": "bdd scenario generator",
+      "folder": "bdd-scenario-generator",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "NLP-driven BDD test scenario generator that converts user stories and product requirements into structured Gherkin feature files. Uses NLTK text processing to extract actors, actions, and assertions, bridging the gap between product requirements and test automation in Agile workflows.",
+      "tech_stack": [
+        "nltk",
+        "pytest",
+        "BDD",
+        "NLP",
+        "Test Automation",
+        "Agile",
+        "Gherkin",
+        "Cucumber",
+        "Requirements Analysis",
+        "User Stories"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/bdd-scenario-generator"
+    },
+    {
+      "title": "ai visual regression tester",
+      "folder": "ai-visual-regression-tester",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Computer vision-based visual regression testing tool that detects and classifies UI changes between screenshot baselines using image differencing and structural similarity (SSIM). Identifies layout shifts, color changes, and element mutations with Pillow and scikit-image, generating actionable reports for front-end QA automation.",
+      "tech_stack": [
+        "Pillow",
+        "scikit-image",
+        "numpy",
+        "pytest",
+        "Computer Vision",
+        "Image Processing",
+        "Test Automation",
+        "Visual Testing",
+        "Regression Testing",
+        "Layout Detection",
+        "Screenshot Analysis"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/ai-visual-regression-tester"
+    },
+    {
+      "title": "self healing locator engine",
+      "folder": "self-healing-locator-engine",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Self-healing test automation engine that uses ML-based similarity matching to recover broken CSS/XPath selectors. When UI elements change, it analyzes DOM attributes with TF-IDF vectorization and cosine similarity to recommend alternative locators, reducing test maintenance overhead in Selenium and Playwright frameworks.",
+      "tech_stack": [
+        "beautifulsoup4",
+        "scikit-learn",
+        "numpy",
+        "pytest",
+        "Machine Learning",
+        "UI Automation",
+        "Self-Healing Tests",
+        "DOM Analysis",
+        "Selector Generation",
+        "Selenium",
+        "Fallback Strategy"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/self-healing-locator-engine"
+    },
+    {
+      "title": "Graph-based QA Agent",
+      "folder": "langgraph-qa-agent",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Custom graph-based QA workflow engine with shared state, conditional routing and simulated test execution.",
+      "tech_stack": [
+        "sentence-transformers",
+        "torch",
+        "numpy",
+        "pytest",
+        "pytest-cov",
+        "AI Agents",
+        "Semantic Search",
+        "NLP",
+        "Graph Architecture",
+        "Semantic Routing",
+        "Embeddings",
+        "State Persistence"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/langgraph-qa-agent"
+    },
+    {
+      "title": "playwright ai test generator",
+      "folder": "playwright-ai-test-generator",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "NLP-powered test code generation framework that transforms natural language workflow descriptions into runnable Playwright end-to-end test scripts. Parses step descriptions using text analysis, generates resilient selectors, and outputs complete pytest-compatible test files with assertions and page interactions.",
+      "tech_stack": [
+        "flask",
+        "pytest",
+        "playwright",
+        "pytest-playwright",
+        "Test Automation",
+        "Code Generation",
+        "NLP",
+        "UI Automation",
+        "E2E Testing",
+        "Script Generation"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/playwright-ai-test-generator"
+    },
+    {
+      "title": "AI Study Assistant",
+      "folder": "AI_study_assistant",
+      "category": "rag",
+      "difficulty": "advanced",
+      "description": "Retrieval-Augmented Generation (RAG) system enabling document upload (PDF, TXT, Markdown) with AI-generated answers grounded in source material. Uses semantic chunking, FAISS vector search for embedding retrieval, and Anthropic Claude for context-aware natural language generation with source citations.",
+      "tech_stack": [
+        "FastAPI",
+        "FAISS",
+        "sentence-transformers",
+        "Anthropic Claude",
+        "JavaScript",
+        "RAG",
+        "Vector Search",
+        "LLM",
+        "Semantic Search",
+        "Document Processing",
+        "Embeddings"
+      ],
+      "features": [
+        "Document upload and semantic chunking",
+        "Vector embedding and FAISS retrieval",
+        "Question-answering with source attribution"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/AI_study_assistant"
+    },
+    {
+      "title": "RAG QA Evaluator",
+      "folder": "RAG_QA_Evaluator",
+      "category": "ai-safety",
+      "difficulty": "advanced",
+      "description": "Automated evaluation framework for RAG chatbot systems in P&C insurance using LLM-as-judge methodology. Measures answer quality across four dimensions -- groundedness, relevance, latency, and retrieval accuracy -- with BDD scenario testing, ChromaDB vector storage, and NVIDIA NIM-powered Llama inference.",
+      "tech_stack": [
+        "ChromaDB",
+        "NVIDIA NIM",
+        "Llama 3.1",
+        "behave (BDD)",
+        "Jinja2",
+        "ONNX",
+        "RAG",
+        "LLM Evaluation",
+        "AI Safety",
+        "Vector Search",
+        "LLM-as-Judge"
+      ],
+      "features": [
+        "Four-dimension quality evaluation with LLM-as-judge",
+        "Local ChromaDB vector store with persistent storage",
+        "BDD/Gherkin test scenarios with HTML dashboard reporting"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/RAG_QA_Evaluator"
+    },
+    {
+      "title": "Local AI QA Engineer",
+      "folder": "Local_AI_QA_Engineer",
+      "category": "agentic-ai",
+      "difficulty": "advanced",
+      "description": "Autonomous AI agent for end-to-end web testing that navigates websites, detects bugs, and generates Playwright test scripts with structured severity-rated reports. Performs accessibility audits, performance profiling, and responsive layout validation using NVIDIA NIM with Llama 3.2 for intelligent decision-making.",
+      "tech_stack": [
+        "Playwright",
+        "NVIDIA NIM",
+        "Nemotron-120B",
+        "Llama 3.2",
+        "Docker",
+        "Autonomous Agents",
+        "Test Automation",
+        "Accessibility Testing",
+        "Bug Detection",
+        "Screenshot Analysis",
+        "Web Scraping"
+      ],
+      "features": [
+        "Automated website navigation and AI-powered bug detection",
+        "Playwright test code generation",
+        "Multi-model support with performance and accessibility audits"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/Local_AI_QA_Engineer"
+    },
+    {
+      "title": "Second Brain (AI Bookmark Manager)",
+      "folder": "AI_bookmark_manager",
+      "category": "vector-search",
+      "difficulty": "intermediate",
+      "description": "AI-powered bookmark manager with semantic search and auto-classification using NLP. Fetches web page metadata via Beautiful Soup web scraping, generates extractive summaries, and provides TF-IDF cosine similarity search with SQLite FTS5 full-text fallback for intelligent knowledge organization and retrieval.",
+      "tech_stack": [
+        "Flask",
+        "Beautiful Soup",
+        "SQLite FTS5",
+        "scikit-learn",
+        "NumPy",
+        "Semantic Search",
+        "NLP",
+        "Web Scraping",
+        "Full-Text Search",
+        "Content Classification",
+        "Auto-Tagging",
+        "TF-IDF",
+        "Cosine Similarity"
+      ],
+      "features": [
+        "Web scraping with metadata extraction and auto-tagging",
+        "Semantic search with FTS5 keyword fallback",
+        "Content classification into categories"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/AI_bookmark_manager"
+    },
+    {
+      "title": "AI Resume Analyzer & ATS Optimizer",
+      "folder": "AI_resume_analyzer",
+      "category": "llm-tools",
+      "difficulty": "intermediate",
+      "description": "Full-stack web application for resume optimization using NLP-based keyword extraction and ATS compatibility scoring. Analyzes resumes against job descriptions, identifies keyword gaps, and generates AI-powered bullet point rewrites via multi-provider LLM support (Anthropic Claude, NVIDIA NIM, OpenAI).",
+      "tech_stack": [
+        "Flask",
+        "pdfplumber",
+        "python-docx",
+        "Anthropic Claude",
+        "NVIDIA NIM",
+        "LLM",
+        "NLP",
+        "ATS Optimization",
+        "REST API",
+        "PDF Processing",
+        "Keyword Analysis",
+        "Multi-Provider LLM"
+      ],
+      "features": [
+        "ATS compatibility scoring with keyword matching",
+        "AI-generated suggestions for critical keyword gaps",
+        "Multi-provider LLM support for bullet point improvements"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/AI_resume_analyzer"
+    },
+    {
+      "title": "AI Meeting Summarizer",
+      "folder": "AI_Meeting_Summarizer",
+      "category": "llm-tools",
+      "difficulty": "intermediate",
+      "description": "NLP-powered meeting notes processor that transforms unstructured text into structured, actionable summaries using LLM-based text extraction. Identifies key decisions, generates prioritized action items with assignees, and produces timestamped documentation for stakeholder communication and project tracking.",
+      "tech_stack": [
+        "Python",
+        "LLM API",
+        "LLM",
+        "NLP",
+        "Text Summarization",
+        "Prompt Engineering",
+        "Action Items",
+        "Decision Extraction",
+        "Meeting Notes"
+      ],
+      "features": [
+        "Extracts key decisions from discussions",
+        "Generates prioritized action items with assignees",
+        "Produces timestamped meeting documentation"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/AI_Meeting_Summarizer"
+    },
+    {
+      "title": "JyotishTrader",
+      "folder": "JyotishTrader",
+      "category": "automation",
+      "difficulty": "advanced",
+      "description": "Automated algorithmic trading system combining quantitative analysis with rule-based signal generation across eight analytical layers. Supports dual market execution (NSE via Zerodha Kite, US via Alpaca API) with paper and live trading modes, SQLite persistence, and a Streamlit real-time dashboard with 165 test cases.",
+      "tech_stack": [
+        "Streamlit",
+        "Zerodha Kite Connect",
+        "Alpaca API",
+        "SQLite",
+        "Docker",
+        "Algorithmic Trading",
+        "REST API",
+        "Dashboard",
+        "Financial Analysis",
+        "Paper Trading",
+        "Live Trading",
+        "NSE",
+        "US Markets"
+      ],
+      "features": [
+        "Eight-layer Vedic analysis with planetary hour trading",
+        "Dual market support (NSE + US) with paper and live modes",
+        "Streamlit dashboard with 165 test cases"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/JyotishTrader"
+    },
+    {
+      "title": "Mood-Based Music Recommender",
+      "folder": "mood-music-recommender",
+      "category": "recommendation-system",
+      "difficulty": "advanced",
+      "description": "Machine learning recommendation engine that maps natural language mood descriptions to music preferences using NLP sentiment analysis and K-Means clustering. Combines NLTK text processing with scikit-learn unsupervised learning to generate genre, tempo, and playlist recommendations from emotional context.",
+      "tech_stack": [
+        "scikit-learn",
+        "pandas",
+        "numpy",
+        "nltk",
+        "matplotlib",
+        "seaborn",
+        "Recommendation Systems",
+        "Sentiment Analysis",
+        "Data Visualization",
+        "K-Means Clustering"
+      ],
+      "features": [
+        "Natural language mood parsing",
+        "K-Means clustering",
+        "Sentiment-to-audio mapping"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/mood-music-recommender"
+    },
+    {
+      "title": "Smart Text Similarity Engine",
+      "folder": "smart-text-similarity",
+      "category": "nlp",
+      "difficulty": "intermediate",
+      "description": "NLP text similarity engine combining TF-IDF vectorization, cosine similarity, and Jaccard distance for multi-algorithm semantic matching. Serves similarity scores through a Flask REST API with batch CSV processing support, applicable to document deduplication, plagiarism detection, and content recommendation.",
+      "tech_stack": [
+        "scikit-learn",
+        "pandas",
+        "nltk",
+        "numpy",
+        "flask",
+        "NLP",
+        "Text Analytics",
+        "REST API",
+        "TF-IDF",
+        "Cosine Similarity",
+        "Jaccard Distance",
+        "Batch Processing"
+      ],
+      "features": [
+        "Multi-algorithm similarity scoring",
+        "REST API",
+        "Batch CSV processing"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/smart-text-similarity"
+    },
+    {
+      "title": "AI Test Data Generator",
+      "folder": "ai-test-data-generator",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Schema-aware synthetic test data generation engine using constraint satisfaction and boundary value analysis. Generates realistic data for insurance policies, user profiles, and API payloads with negative test case generation, supporting QA automation workflows across multiple domains.",
+      "tech_stack": [
+        "numpy",
+        "scikit-learn",
+        "pytest",
+        "Test Automation",
+        "Data Generation",
+        "Boundary Value Analysis",
+        "Negative Testing",
+        "Schema Design"
+      ],
+      "features": [],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/ai-test-data-generator"
+    },
+    {
+      "title": "API Chaos Tester - Intelligent API Fuzz Testing",
+      "folder": "api-chaos-tester",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Intelligent API fuzz testing framework that parses OpenAPI specifications to generate chaos test strategies including boundary attacks, type confusion, null injection, and Unicode payloads. Uses ML-based failure prediction with scikit-learn to prioritize high-risk endpoints, with concurrent execution and HTML report generation.",
+      "tech_stack": [
+        "httpx",
+        "pydantic",
+        "pyyaml",
+        "scikit-learn",
+        "click",
+        "rich",
+        "jinja2",
+        "pytest",
+        "API Testing",
+        "Chaos Engineering",
+        "Fuzz Testing",
+        "CI/CD",
+        "OpenAPI",
+        "Property-Based Testing",
+        "Concurrent Testing",
+        "Boundary Testing",
+        "Security Testing"
+      ],
+      "features": [
+        "OpenAPI spec parsing",
+        "ML failure prediction",
+        "Property-based testing",
+        "Chaos strategies",
+        "Concurrent testing",
+        "HTML report with failure analysis"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/api-chaos-tester"
+    },
+    {
+      "title": "DAG Workflow Engine - ML Pipeline Orchestrator",
+      "folder": "dag-workflow-engine",
+      "category": "workflow-orchestration",
+      "difficulty": "advanced",
+      "description": "DAG-based ML pipeline orchestrator using NetworkX for topological task dependency resolution with parallel execution. Supports YAML-defined workflows, retry with exponential backoff, state persistence, and built-in ML tasks, providing lightweight workflow orchestration without heavyweight infrastructure dependencies.",
+      "tech_stack": [
+        "networkx",
+        "pydantic",
+        "pyyaml",
+        "click",
+        "rich",
+        "pytest",
+        "Workflow Orchestration",
+        "DAG",
+        "Parallel Computing",
+        "Task Scheduling",
+        "State Management",
+        "Retry Logic",
+        "Topological Sort"
+      ],
+      "features": [
+        "YAML DAG configuration",
+        "Topological execution",
+        "Built-in ML tasks",
+        "Retry with backoff",
+        "State persistence",
+        "Rich terminal UI"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/dag-workflow-engine"
+    },
+    {
+      "title": "Data Quality Sentinel - Automated Data Validation Framework",
+      "folder": "data-quality-sentinel",
+      "category": "data-engineering",
+      "difficulty": "advanced",
+      "description": "Automated data validation framework for Data Engineering pipelines supporting 12+ check types with YAML-defined quality expectations. Uses Kolmogorov-Smirnov statistical anomaly detection for distribution drift, generates HTML quality reports with trend tracking, and returns CI/CD-compatible exit codes.",
+      "tech_stack": [
+        "pandas",
+        "pydantic",
+        "pyyaml",
+        "jinja2",
+        "scipy",
+        "click",
+        "pytest",
+        "Data Quality",
+        "Statistical Analysis",
+        "Data Engineering",
+        "CI/CD",
+        "Anomaly Detection",
+        "KS Test",
+        "Trend Tracking",
+        "HTML Reporting"
+      ],
+      "features": [
+        "YAML validation expectations",
+        "12+ check types",
+        "KS-test anomaly detection",
+        "HTML quality reports",
+        "Trend tracking",
+        "CI/CD exit codes"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/data-quality-sentinel"
+    },
+    {
+      "title": "DataWeave - Declarative Data Pipeline Framework",
+      "folder": "dataweave",
+      "category": "data-engineering",
+      "difficulty": "advanced",
+      "description": "Published PyPI package. Declarative ETL pipeline framework with YAML-defined Data Engineering workflows supporting filter, transform, aggregate, join, and validate operators. Features automatic schema inference, data quality checks, and HTML profiling reports for end-to-end data processing. Install: pip install dataweave-lib",
+      "tech_stack": [
+        "pandas",
+        "pydantic",
+        "pyyaml",
+        "click",
+        "jinja2",
+        "pytest",
+        "ETL",
+        "Data Pipelines",
+        "Data Quality",
+        "Data Engineering",
+        "Schema Inference",
+        "Data Profiling",
+        "Declarative Programming",
+        "Open Source"
+      ],
+      "features": [
+        "YAML-defined pipeline configuration",
+        "Built-in operators: filter, transform, aggregate, join, validate",
+        "Automatic schema inference",
+        "Data quality checks",
+        "HTML profiling report generation"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/dataweave",
+      "pypi_url": "https://pypi.org/project/dataweave-lib/"
+    },
+    {
+      "title": "EmbedKit - Production Embedding Pipeline Toolkit",
+      "folder": "embedkit",
+      "category": "vector-search",
+      "difficulty": "advanced",
+      "description": "Published PyPI package. Production-grade embedding pipeline toolkit for vector search and RAG applications. Supports multiple chunking strategies, sentence-transformer embedding generation with disk caching, and a unified vector store interface (FAISS + in-memory) with hybrid BM25 retrieval. Install: pip install embedkit-py",
+      "tech_stack": [
+        "sentence-transformers",
+        "faiss-cpu",
+        "numpy",
+        "click",
+        "pydantic",
+        "pytest",
+        "Vector Search",
+        "RAG",
+        "Semantic Search",
+        "Embeddings",
+        "Hybrid Search",
+        "BM25",
+        "Chunking Strategies",
+        "Open Source"
+      ],
+      "features": [
+        "Multiple chunking strategies",
+        "Embedding generation with disk caching",
+        "Vector store abstraction: FAISS and in-memory",
+        "Hybrid search: vector + BM25",
+        "CLI tool for indexing and querying"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/embedkit",
+      "pypi_url": "https://pypi.org/project/embedkit-py/"
+    },
+    {
+      "title": "Event-Driven ML Pipeline - Real-Time Stream Processing",
+      "folder": "event-driven-ml-pipeline",
+      "category": "real-time-ai",
+      "difficulty": "advanced",
+      "description": "Event-driven stream processing framework for real-time ML inference with async pub/sub message broker architecture. Features tumbling and sliding window aggregation, real-time feature engineering, online prediction serving via FastAPI, and dead letter queue handling without external broker dependencies.",
+      "tech_stack": [
+        "fastapi",
+        "uvicorn",
+        "scikit-learn",
+        "numpy",
+        "pandas",
+        "pydantic",
+        "pytest",
+        "Stream Processing",
+        "Event-Driven Architecture",
+        "Real-Time Systems",
+        "Feature Engineering",
+        "Pub/Sub",
+        "Async Programming",
+        "Window Aggregation",
+        "Online Prediction",
+        "Dead Letter Queue"
+      ],
+      "features": [
+        "Async pub/sub broker",
+        "Tumbling and sliding windows",
+        "Real-time feature engineering",
+        "Online prediction",
+        "Dead letter queue",
+        "Monitoring dashboard"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/event-driven-ml-pipeline"
+    },
+    {
+      "title": "Feature Store Lite - Lightweight ML Feature Store",
+      "folder": "feature-store-lite",
+      "category": "feature-store",
+      "difficulty": "advanced",
+      "description": "Lightweight ML feature store with feature registration, versioned feature sets, and point-in-time correct joins for training/serving consistency. Provides a FastAPI REST API for online feature serving, drift detection, and CLI management with SQLite and Parquet storage backends.",
+      "tech_stack": [
+        "fastapi",
+        "uvicorn",
+        "pandas",
+        "pyarrow",
+        "pydantic",
+        "click",
+        "pytest",
+        "Feature Engineering",
+        "MLOps",
+        "Data Engineering",
+        "Drift Detection",
+        "Versioning",
+        "Point-in-Time Joins",
+        "Feature Store"
+      ],
+      "features": [
+        "Feature registration with schemas",
+        "Versioned feature sets",
+        "Point-in-time correct joins",
+        "REST API for serving",
+        "Drift detection",
+        "CLI management"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/feature-store-lite"
+    },
+    {
+      "title": "GraphQL AI Gateway - Unified AI Model API",
+      "folder": "graphql-ai-gateway",
+      "category": "api-ai-service",
+      "difficulty": "advanced",
+      "description": "GraphQL API gateway for unified multi-model AI inference using Strawberry GraphQL and FastAPI. Features intelligent task-based model routing, response caching with TTL, rate limiting, and request batching for high-throughput ML model serving behind a single GraphQL endpoint.",
+      "tech_stack": [
+        "strawberry-graphql",
+        "fastapi",
+        "uvicorn",
+        "scikit-learn",
+        "numpy",
+        "pydantic",
+        "httpx",
+        "pytest",
+        "GraphQL",
+        "API Gateway",
+        "Caching",
+        "Rate Limiting",
+        "Microservices",
+        "Model Routing",
+        "Request Batching",
+        "Strawberry GraphQL"
+      ],
+      "features": [
+        "GraphQL inference schema",
+        "Multi-model routing",
+        "Response caching with TTL",
+        "Rate limiting",
+        "Request batching",
+        "Health monitoring"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/graphql-ai-gateway"
+    },
+    {
+      "title": "Knowledge Graph Builder",
+      "folder": "knowledge-graph-builder",
+      "category": "knowledge-graph",
+      "difficulty": "advanced",
+      "description": "NLP-powered knowledge graph construction system that extracts entities and relationships from unstructured text using NLTK. Builds queryable graph structures with NetworkX supporting shortest path, PageRank centrality, and connected component analysis, served through a FastAPI REST API with bulk ingestion.",
+      "tech_stack": [
+        "networkx",
+        "nltk",
+        "fastapi",
+        "uvicorn",
+        "pydantic",
+        "numpy",
+        "httpx",
+        "pytest",
+        "Knowledge Graphs",
+        "Entity Extraction",
+        "Graph Algorithms",
+        "REST API",
+        "PageRank",
+        "Relationship Extraction",
+        "Text Mining"
+      ],
+      "features": [
+        "NLP entity extraction",
+        "Relationship extraction",
+        "NetworkX graph",
+        "Graph queries: shortest path, PageRank",
+        "FastAPI REST API",
+        "Bulk ingestion"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/knowledge-graph-builder"
+    },
+    {
+      "title": "LogPilot - AI-Powered Log Analysis CLI",
+      "folder": "logpilot",
+      "category": "mlops",
+      "difficulty": "advanced",
+      "description": "Published PyPI package. AI-powered log analysis CLI for MLOps and DevOps observability. Parses structured and unstructured log formats, detects anomalies via statistical methods and K-Means clustering, and performs automated root cause analysis with incident report generation. Install: pip install logpilot-py",
+      "tech_stack": [
+        "click",
+        "scikit-learn",
+        "pandas",
+        "numpy",
+        "pydantic",
+        "rich",
+        "pytest",
+        "MLOps",
+        "Anomaly Detection",
+        "Log Analysis",
+        "Observability",
+        "Incident Response",
+        "Clustering",
+        "Root Cause Analysis",
+        "Open Source"
+      ],
+      "features": [
+        "Multi-format log parsing",
+        "Statistical anomaly detection",
+        "Pattern clustering",
+        "Root cause analysis",
+        "Rich terminal output",
+        "Incident report generation"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/logpilot",
+      "pypi_url": "https://pypi.org/project/logpilot-py/"
+    },
+    {
+      "title": "ML Experiment Tracker",
+      "folder": "ml-experiment-tracker",
+      "category": "mlops",
+      "difficulty": "advanced",
+      "description": "Lightweight MLOps experiment tracking system for logging hyperparameters, metrics, and artifacts across ML training runs. Features a Flask web dashboard with metric visualization charts, tag-based experiment organization, and CSV/JSON export, all backed by SQLite with zero external dependencies.",
+      "tech_stack": [
+        "flask",
+        "pandas",
+        "matplotlib",
+        "click",
+        "pydantic",
+        "pytest",
+        "MLOps",
+        "Experiment Tracking",
+        "Data Visualization",
+        "Dashboard",
+        "Metrics",
+        "Hyperparameter Tuning",
+        "CSV Export"
+      ],
+      "features": [
+        "Log parameters, metrics, artifacts",
+        "Tag-based organization",
+        "Flask dashboard with charts",
+        "Metric visualization",
+        "CLI for listing/exporting",
+        "CSV/JSON export"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/ml-experiment-tracker"
+    },
+    {
+      "title": "Multi-Agent Code Review System",
+      "folder": "multi-agent-code-reviewer",
+      "category": "multi-agent",
+      "difficulty": "advanced",
+      "description": "Multi-agent architecture with four specialized agents (Security, Performance, Style, Orchestrator) collaborating via asynchronous message-passing for automated code review. Uses AST-based static analysis, priority-based finding aggregation, and configurable review profiles for comprehensive code quality assessment.",
+      "tech_stack": [
+        "pydantic",
+        "click",
+        "rich",
+        "pytest",
+        "Multi-Agent Systems",
+        "Code Review",
+        "Static Analysis",
+        "Software Architecture",
+        "Message Passing",
+        "Security Analysis",
+        "Performance Analysis",
+        "Agent Orchestration"
+      ],
+      "features": [
+        "Four specialized review agents",
+        "AST-based code analysis",
+        "Message-passing architecture",
+        "Priority-based finding aggregation",
+        "Rich terminal output",
+        "Configurable review profiles"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/multi-agent-code-reviewer"
+    },
+    {
+      "title": "PromptGuard - LLM Output Validation Framework",
+      "folder": "promptguard",
+      "category": "guardrails",
+      "difficulty": "advanced",
+      "description": "Published PyPI package. LLM output validation and AI safety framework with schema enforcement for structured JSON outputs, PII detection (emails, SSNs, credit cards), toxicity filtering, and hallucination risk scoring. Configurable YAML rule chains for guardrails in production AI systems. Install: pip install promptguard-py",
+      "tech_stack": [
+        "pydantic",
+        "click",
+        "pyyaml",
+        "pytest",
+        "LLM",
+        "AI Safety",
+        "Prompt Engineering",
+        "Data Validation",
+        "PII Detection",
+        "Toxicity Detection",
+        "Schema Validation",
+        "Guardrails",
+        "Open Source"
+      ],
+      "features": [
+        "Schema validation for JSON/structured LLM outputs",
+        "PII detection (emails, phones, SSNs, credit cards)",
+        "Toxicity scoring with pattern matching",
+        "Hallucination risk scoring",
+        "CLI tool and Python API",
+        "Configurable rule chains with YAML config"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/promptguard",
+      "pypi_url": "https://pypi.org/project/promptguard-py/"
+    },
+    {
+      "title": "Real-Time ML Inference Server",
+      "folder": "realtime-inference-server",
+      "category": "model-serving",
+      "difficulty": "advanced",
+      "description": "Production-grade ML model serving infrastructure with FastAPI REST and WebSocket streaming endpoints. Supports batched prediction, model hot-reloading, A/B testing for canary deployments, in-memory feature cache with TTL, and health monitoring for low-latency real-time inference.",
+      "tech_stack": [
+        "fastapi",
+        "uvicorn",
+        "websockets",
+        "scikit-learn",
+        "numpy",
+        "pydantic",
+        "httpx",
+        "pytest",
+        "Model Serving",
+        "Real-Time Systems",
+        "A/B Testing",
+        "Microservices",
+        "WebSocket",
+        "Hot Reload",
+        "Feature Cache",
+        "Health Monitoring",
+        "Streaming"
+      ],
+      "features": [
+        "WebSocket streaming predictions",
+        "REST batch inference",
+        "Model hot-reloading",
+        "A/B testing",
+        "Feature cache with TTL",
+        "Health monitoring"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/realtime-inference-server"
+    },
+    {
+      "title": "TestPilot AI - Intelligent Test Generation Framework",
+      "folder": "testpilot-ai",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Published PyPI package. Intelligent test generation framework using Python AST parsing for static code analysis. Generates pytest test suites with boundary value analysis, equivalence partitioning, and LLM-enhanced generation for comprehensive automated code coverage. Install: pip install testpilot-ai",
+      "tech_stack": [
+        "click",
+        "pydantic",
+        "pytest",
+        "jinja2",
+        "Test Generation",
+        "Code Analysis",
+        "CI/CD",
+        "AST Parsing",
+        "Boundary Value Analysis",
+        "Equivalence Partitioning",
+        "Coverage Analysis",
+        "Open Source"
+      ],
+      "features": [
+        "AST-based code analysis",
+        "Boundary value test generation",
+        "Equivalence partitioning",
+        "LLM-enhanced generation (Claude CLI default)",
+        "pytest plugin",
+        "Coverage gap detection"
+      ],
+      "test_status": "PASSED",
+      "repo_url": "https://github.com/sonimaharshi1999/testpilot-ai",
+      "pypi_url": "https://pypi.org/project/testpilot-ai/"
+    },
+    {
+      "title": "GOSU Code Analyzer - Static Analysis for Guidewire Development",
+      "folder": "gosu-code-analyzer",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Static analysis tool for Guidewire's GOSU programming language targeting InsuranceSuite codebases. Detects cyclomatic complexity, naming violations, SQL injection patterns, deprecated API usage, and security anti-patterns with 12 configurable rules, HTML reports, and CI/CD-compatible exit codes.",
+      "tech_stack": [
+        "click",
+        "pydantic",
+        "rich",
+        "jinja2",
+        "pytest",
+        "Static Analysis",
+        "Code Quality",
+        "Security Analysis",
+        "CI/CD",
+        "Guidewire",
+        "GOSU",
+        "Linting",
+        "HTML Reporting"
+      ],
+      "features": [
+        "12 built-in analysis rules",
+        "GOSU file parsing",
+        "HTML quality reports",
+        "CI/CD exit codes",
+        "Configurable rules via YAML",
+        "Rich terminal output"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Guidewire Claim Intelligence - ML-Powered Claim Triage & Fraud Detection",
+      "folder": "guidewire-claim-intelligence",
+      "category": "machine-learning",
+      "difficulty": "advanced",
+      "description": "Machine learning claim intelligence engine for P&C insurance built on synthetic ClaimCenter data. Predicts claim severity with Random Forest classification, recommends adjuster assignment, estimates loss reserves, and flags fraud risk using Isolation Forest anomaly detection across Auto, Homeowners, and Workers Comp lines.",
+      "tech_stack": [
+        "scikit-learn",
+        "pandas",
+        "numpy",
+        "fastapi",
+        "uvicorn",
+        "pydantic",
+        "matplotlib",
+        "pytest",
+        "Machine Learning",
+        "Fraud Detection",
+        "Anomaly Detection",
+        "P&C Insurance",
+        "REST API",
+        "Classification",
+        "Prediction",
+        "Reserve Estimation",
+        "Isolation Forest"
+      ],
+      "features": [
+        "Claim severity prediction (1-5 scale)",
+        "Adjuster recommendation by expertise",
+        "Reserve estimation",
+        "Fraud risk scoring with Isolation Forest",
+        "FastAPI REST API",
+        "Feature importance explanations"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Guidewire Test Data Forge - AI-Powered Insurance Test Data Generator",
+      "folder": "guidewire-test-data-forge",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "AI-powered test data generator for Guidewire InsuranceSuite producing internally consistent PolicyCenter, BillingCenter, and ClaimCenter records across 8 P&C insurance lines. Enforces domain constraint validation with a rule engine, supports edge case generation, and outputs JSON/CSV/XML for QA automation pipelines.",
+      "tech_stack": [
+        "pydantic",
+        "click",
+        "pandas",
+        "numpy",
+        "jinja2",
+        "faker",
+        "pytest",
+        "Test Data Management",
+        "P&C Insurance",
+        "BDD",
+        "Data Generation",
+        "Guidewire",
+        "Domain Rules",
+        "JSON",
+        "CSV",
+        "XML"
+      ],
+      "features": [
+        "8 P&C insurance lines",
+        "Policy-billing-claims chain consistency",
+        "Domain rule engine",
+        "Edge case generator",
+        "JSON/CSV/XML output",
+        "BDD scenario generation",
+        "LLM-enhanced descriptions (optional)"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Insurance QA MCP Server - Model Context Protocol for QA Automation",
+      "folder": "insurance-qa-mcp-server",
+      "category": "mcp",
+      "difficulty": "advanced",
+      "description": "Model Context Protocol (MCP) server extending AI coding assistants with 10 QA automation tools for insurance domains. Provides test execution, synthetic data generation, GOSU code analysis, and P&C insurance validation resources with 3 prompt templates, built on the official MCP Python SDK for seamless Claude Code integration.",
+      "tech_stack": [
+        "mcp",
+        "pydantic",
+        "click",
+        "pytest",
+        "pandas",
+        "numpy",
+        "fastapi",
+        "Model Context Protocol",
+        "AI Tool Integration",
+        "Test Automation",
+        "P&C Insurance",
+        "Claude API",
+        "QA Automation",
+        "MCP"
+      ],
+      "features": [
+        "10 MCP tools: run_tests, generate_test_data, lint_code, validate_claim, validate_policy, find_flaky_tests, analyze_coverage, suggest_tests, check_test_health, generate_bdd_scenarios",
+        "4 MCP resources: projects list, coverage data, insurance lines, test patterns",
+        "3 MCP prompts: review failures, plan test strategy, triage bug",
+        "Full Claude Code ecosystem: CLAUDE.md, hooks, skills, agents, commands, rules",
+        "P&C insurance domain validation for 8 lines of business"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "SmartAutomator - Adaptive API/UI Automation Framework",
+      "folder": "smart-automator",
+      "category": "qa-ai-automation",
+      "difficulty": "advanced",
+      "description": "Adaptive test automation framework that intelligently selects between REST API calls and Playwright UI automation. Features three script generation modes (prompt-based, screenshot-based, recording-enhanced), AI-generated XPath selectors with self-healing on failure, a humanizer layer for bot detection bypass, and cron scheduling.",
+      "tech_stack": [
+        "playwright",
+        "httpx",
+        "pydantic",
+        "click",
+        "rich",
+        "pillow",
+        "pyyaml",
+        "jinja2",
+        "pytest",
+        "Voice Assistant",
+        "Computer Vision",
+        "Desktop Automation",
+        "Speech Recognition",
+        "Self-Healing Tests",
+        "UI Automation",
+        "API Testing",
+        "Bezier Curves",
+        "AI Assistant",
+        "Screen Capture"
+      ],
+      "features": [
+        "API/UI hybrid strategy selector",
+        "Prompt-to-script generation",
+        "Screenshot-to-selector generation",
+        "Recording enhancement with AI",
+        "Self-healing selectors",
+        "Humanizer (Bezier mouse, Gaussian delays, realistic typing)",
+        "Cron scheduler",
+        "Platform registry with YAML configs"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Meeting Mood Analyzer: Real-Time Sentiment Tracker for Team Standups",
+      "folder": "meeting-mood-analyzer",
+      "category": "nlp",
+      "difficulty": "beginner",
+      "description": "Real-time NLP sentiment analysis tool for meeting transcripts using Hugging Face transformer models with zero-shot classification. Detects stress spikes, disengagement signals, and speaker dominance patterns, generating meeting health scores and actionable recommendations for engineering team retrospectives and people analytics.",
+      "tech_stack": [
+        "transformers",
+        "torch",
+        "scikit-learn",
+        "pandas",
+        "numpy",
+        "pydantic",
+        "click",
+        "rich",
+        "matplotlib",
+        "seaborn",
+        "Sentiment Analysis",
+        "NLP",
+        "Zero-Shot Classification",
+        "Team Analytics",
+        "Speaker Analysis",
+        "Deep Learning"
+      ],
+      "features": [
+        "Sentence-level sentiment timeline showing mood shifts across a meeting",
+        "Speaker balance analysis flagging dominance ratios and silent participants",
+        "Stress language detector using zero-shot classification (urgency, frustration, confusion)",
+        "Meeting health score with actionable plain-English recommendations",
+        "ASCII + PNG mood timeline chart exportable to reports"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "JEV Hybrid Decision Engine",
+      "folder": "jev-hybrid-engine",
+      "category": "ai-infrastructure",
+      "difficulty": "advanced",
+      "description": "Hybrid decision engine combining TypeSafe JEV (System One) with LLM fallback for confidence-gated AI routing across ticket triage, claim assessment, content moderation, and intent classification",
+      "tech_stack": [
+        "python",
+        "typesafe-sdk",
+        "pydantic",
+        "click",
+        "rich",
+        "httpx"
+      ],
+      "features": [],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "RL-Based Agent Evaluation Harness",
+      "folder": "rl-agent-eval-harness",
+      "category": "agentic-ai",
+      "difficulty": "advanced",
+      "description": "Reinforcement learning environment for evaluating and benchmarking agentic AI workflows. OpenAI Gymnasium-style environments where agents navigate multi-step enterprise tasks with configurable reward shaping. Measures robustness, failure recovery, and decision quality across diverse task distributions with statistical significance testing.",
+      "tech_stack": [
+        "gymnasium",
+        "numpy",
+        "scikit-learn",
+        "pandas",
+        "matplotlib",
+        "pydantic",
+        "click",
+        "rich",
+        "pytest",
+        "Reinforcement Learning",
+        "Agent Benchmarking",
+        "AI Agents",
+        "Evaluation",
+        "Reward Shaping",
+        "Statistical Analysis"
+      ],
+      "features": [
+        "Gymnasium-compatible environments for multi-step enterprise agent tasks",
+        "Configurable reward shaping for robustness and failure recovery measurement",
+        "Statistical benchmarking with confidence intervals across agent runs",
+        "Decision quality scoring with step-level and episode-level metrics",
+        "Pluggable agent interface supporting any LLM-based or rule-based agent"
+      ],
+      "test_status": "PENDING"
+    },
+    {
+      "title": "LangGraph Multi-Step Agent Orchestrator",
+      "folder": "langgraph-agent-orchestrator",
+      "category": "agentic-ai",
+      "difficulty": "advanced",
+      "description": "Production-grade multi-step agent orchestrator built with LangGraph for stateful, graph-based workflow execution. Implements conditional branching, parallel tool execution, human-in-the-loop checkpoints, and structured state management. Supports dynamic agent routing based on task classification with retry logic and graceful error recovery across multi-turn conversations.",
+      "tech_stack": [
+        "langgraph",
+        "langchain",
+        "pydantic",
+        "fastapi",
+        "pytest",
+        "LangGraph",
+        "LangChain",
+        "Multi-Agent Orchestration",
+        "Stateful Workflows",
+        "Human-in-the-Loop",
+        "Agent Graph Architecture",
+        "Conditional Routing",
+        "Tool Use"
+      ],
+      "features": [
+        "LangGraph-based stateful agent graph with conditional branching and parallel execution",
+        "LangChain tool integration with dynamic routing based on task classification",
+        "Human-in-the-loop checkpoints for approval workflows",
+        "Structured state management with Pydantic models and persistence",
+        "FastAPI REST API for agent invocation with streaming responses"
+      ],
+      "test_status": "PENDING"
+    },
+    {
+      "title": "LangChain RAG Pipeline with Advanced Retrieval",
+      "folder": "langchain-rag-pipeline",
+      "category": "rag",
+      "difficulty": "advanced",
+      "description": "Production RAG pipeline built with LangChain featuring multi-strategy retrieval (dense embeddings + sparse BM25 + parent-document retrieval), contextual compression, self-querying retrieval with metadata filtering, and conversational memory for multi-turn Q&A. Includes RAGAS-based evaluation measuring faithfulness, answer relevance, and context precision.",
+      "tech_stack": [
+        "langchain",
+        "faiss-cpu",
+        "chromadb",
+        "pydantic",
+        "fastapi",
+        "pytest",
+        "LangChain",
+        "RAG",
+        "RAGAS Evaluation",
+        "Multi-Strategy Retrieval",
+        "Conversational Memory",
+        "Self-Querying Retrieval",
+        "Contextual Compression"
+      ],
+      "features": [
+        "Multi-strategy retrieval: dense embeddings + BM25 + parent-document retrieval",
+        "Contextual compression reducing irrelevant context before LLM generation",
+        "Self-querying retrieval with automatic metadata filtering from natural language",
+        "Conversational memory for coherent multi-turn Q&A sessions",
+        "RAGAS evaluation: faithfulness, answer relevance, context precision"
+      ],
+      "test_status": "PENDING"
+    },
+    {
+      "title": "GT Desktop App (AI Buddy)",
+      "folder": "gt-desktop-app",
+      "category": "desktop-ai",
+      "difficulty": "advanced",
+      "description": "Production desktop AI companion with 68 Rust backend modules, 130+ registered commands, computer use agent loop, voice pipeline, MCP ecosystem with 18 commands, and SVG screen annotation — competitive with funded products in the market",
+      "tech_stack": [
+        "Rust",
+        "Tauri v2",
+        "WebView2",
+        "Win32 API",
+        "Azure DevOps",
+        "SQLite",
+        "MCP",
+        "SVG",
+        "Claude API",
+        "OpenAI API",
+        "Grok API",
+        "Groq API",
+        "Deepgram",
+        "Speechmatics",
+        "AssemblyAI"
+      ],
+      "features": [
+        "Smart AI router dynamically switching between 4 providers per task",
+        "Computer-use agent loop: click, type, press key, scroll, drag, window management",
+        "Voice pipeline: wake word detection, Whisper STT, TTS, dictation mode",
+        "MCP server manager with 18 commands and dashboard",
+        "Chrome extension backend for browser automation",
+        "Workflow engine, plugin architecture, skill marketplace, conversation memory graph"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "InterviewGuruji",
+      "folder": "interviewguruji",
+      "category": "real-time-ai",
+      "difficulty": "advanced",
+      "description": "Live AI interview coaching SaaS at www.interviewguruji.in with real-time speaker diarization, multi-surface architecture (desktop + mobile + tray), payment integration, and session management",
+      "tech_stack": [
+        "Electron",
+        "Node.js",
+        "Express.js",
+        "Python",
+        "WASAPI",
+        "Speechmatics",
+        "Railway",
+        "Razorpay",
+        "Google OAuth"
+      ],
+      "features": [
+        "Real-time speaker diarization separating interviewer from candidate",
+        "Multi-device: dashboard (laptop) + tray app (PC) + mobile (phone) control surface",
+        "QR-code session pairing between PC and mobile",
+        "Razorpay payment integration with tiered pricing",
+        "Session notes generator capturing full Q&A flow with improvement areas"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Audio Capture Engine",
+      "folder": "audio-capture-engine",
+      "category": "real-time-ai",
+      "difficulty": "advanced",
+      "description": "Real-time system audio + microphone capture and mixing engine using WASAPI loopback with ring buffer architecture and WebSocket streaming to STT providers",
+      "tech_stack": [
+        "Python",
+        "WASAPI",
+        "NumPy",
+        "WebSocket",
+        "Speechmatics"
+      ],
+      "features": [
+        "WASAPI loopback for system audio capture",
+        "Mic + system audio mixing with gain normalization",
+        "Ring buffer shared audio architecture",
+        "WebSocket streaming to Speechmatics/Deepgram/AssemblyAI"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Resume MCP Server",
+      "folder": "resume-mcp-server",
+      "category": "mcp",
+      "difficulty": "intermediate",
+      "description": "MCP server for automated resume generation with JD parsing, ATS scoring, profile matching, gap analysis, and PDF pipeline — hybrid mode with Claude for creative writing",
+      "tech_stack": [
+        "Python",
+        "MCP",
+        "python-docx",
+        "docx2pdf",
+        "FastAPI"
+      ],
+      "features": [
+        "8 MCP tools: brief, generate, parse-jd, score-ats, suggest-gaps, profile-stats, rules, generate-from-data",
+        "Hybrid workflow: engine handles data/matching, Claude handles creative writing",
+        "ATS keyword-by-keyword scoring with matched/missing breakdown",
+        "Gap-closing project suggestions based on missing skills"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "DailyAI Automation Pipeline",
+      "folder": "dailyai-pipeline",
+      "category": "workflow-orchestration",
+      "difficulty": "advanced",
+      "description": "Fully autonomous daily AI project generation pipeline: ideation, implementation, testing, self-heal, reports, portfolio update, resume update — scheduled via Windows Task Scheduler at 9 AM daily",
+      "tech_stack": [
+        "PowerShell",
+        "Claude CLI",
+        "Windows Task Scheduler",
+        "Python",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "features": [
+        "Autonomous project generation with difficulty rotation by weekday",
+        "Self-healing test loop with max 2 retry attempts",
+        "Quality gate: 2+ source files AND 1+ passing test required",
+        "Automated portfolio generator with 3 themes",
+        "Automated resume and interview prep updates",
+        "56 production-grade projects generated with 647+ tests"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Formula Oracle",
+      "folder": "formula-oracle",
+      "category": "ai-ml",
+      "difficulty": "advanced",
+      "description": "LLM-guided symbolic regression engine that discovers interpretable mathematical formulas from raw data by combining evolutionary algorithms with LLM meta-reasoning as a search oracle",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "scikit-learn",
+        "evolutionary algorithms",
+        "Click"
+      ],
+      "features": [
+        "Evolutionary algorithm-based formula discovery",
+        "LLM as search oracle for guiding symbolic regression",
+        "Interpretable math formula output from raw data"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Hypothesis ML Agent",
+      "folder": "hypothesis-ml-agent",
+      "category": "multi-agent",
+      "difficulty": "advanced",
+      "description": "Autonomous ML experiment agent that accepts natural-language hypotheses, designs ablation studies, runs experiments, and returns statistical evidence reports using ReAct reasoning loop",
+      "tech_stack": [
+        "Python",
+        "scikit-learn",
+        "ReAct loop",
+        "statistical testing"
+      ],
+      "features": [
+        "ReAct reasoning loop for experiment design",
+        "Automated ablation study generation",
+        "Statistical evidence report generation"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Semantic Commit Coach",
+      "folder": "semantic-commit-coach",
+      "category": "nlp",
+      "difficulty": "intermediate",
+      "description": "CLI that embeds git diffs into vector space and suggests conventional commit messages via semantic matching against historical commit patterns",
+      "tech_stack": [
+        "Python",
+        "sentence-transformers",
+        "cosine similarity",
+        "Git"
+      ],
+      "features": [
+        "Git diff embedding via sentence-transformers",
+        "Cosine similarity matching for commit message suggestion",
+        "Conventional commit format enforcement"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Semantic Drift Monitor",
+      "folder": "semantic-drift-monitor",
+      "category": "nlp",
+      "difficulty": "intermediate",
+      "description": "Tracks how domain term meanings evolve across text corpora over time using embedding centroid shifts and statistical significance testing",
+      "tech_stack": [
+        "Python",
+        "sentence-transformers",
+        "permutation tests",
+        "embeddings"
+      ],
+      "features": [
+        "Embedding centroid shift tracking over time",
+        "Permutation test significance scoring",
+        "Term meaning evolution visualization"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Semantic Feature Store",
+      "folder": "semantic-feature-store",
+      "category": "data-engineering",
+      "difficulty": "intermediate",
+      "description": "Natural language feature discovery for ML — data scientists find and retrieve ML features using plain English queries matched via semantic similarity",
+      "tech_stack": [
+        "Python",
+        "sentence-transformers",
+        "Pydantic",
+        "cosine similarity",
+        "SQLite",
+        "Parquet"
+      ],
+      "features": [
+        "NL query to feature matching via embeddings",
+        "Feature catalog with Pydantic validation",
+        "SQLite + Parquet dual storage backend"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "LLM Trace Observatory",
+      "folder": "llm-trace-observatory",
+      "category": "observability",
+      "difficulty": "advanced",
+      "description": "LLM observability platform with distributed tracing, token cost tracking, latency analysis, and evaluation pipelines — inspired by LangSmith/Langfuse architecture",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "OpenTelemetry",
+        "Langfuse",
+        "Helicone"
+      ],
+      "features": [
+        "Distributed tracing for LLM calls with OpenTelemetry",
+        "Token cost dashboards and latency percentile tracking",
+        "Evaluation pipelines with LLM-as-judge scoring",
+        "Run comparison and artifact management"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Lightning KV Store",
+      "folder": "lightning-kv-store",
+      "category": "systems",
+      "difficulty": "advanced",
+      "description": "High-performance Redis-compatible key-value store built in Rust with TCP protocol, concurrent client handling via tokio, and persistence layer",
+      "tech_stack": [
+        "Rust",
+        "TCP",
+        "tokio",
+        "serde"
+      ],
+      "features": [
+        "Redis-compatible command set (GET, SET, DEL, EXPIRE, etc.)",
+        "Concurrent client handling via tokio async runtime",
+        "Persistence layer with AOF and snapshot"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "Durable Workflow Engine",
+      "folder": "durable-workflow-engine",
+      "category": "workflow-orchestration",
+      "difficulty": "advanced",
+      "description": "Durable workflow execution engine with state machine orchestration, automatic retry with exponential backoff, and saga pattern for distributed transactions — inspired by Temporal",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "State Machines"
+      ],
+      "features": [
+        "State machine-based workflow orchestration",
+        "Automatic retry with exponential backoff",
+        "Saga pattern for distributed transactions",
+        "Workflow versioning and migration"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "InfraForge Provider",
+      "folder": "infraforge-provider",
+      "category": "infrastructure",
+      "difficulty": "advanced",
+      "description": "Infrastructure-as-Code provider in Go with HCL parsing, state management, and plan/apply lifecycle for cloud resource provisioning — Terraform-inspired architecture",
+      "tech_stack": [
+        "Go",
+        "HCL parsing",
+        "REST API",
+        "State Management"
+      ],
+      "features": [
+        "HCL configuration parsing",
+        "Plan/apply lifecycle with diff preview",
+        "State management and resource tracking",
+        "Plugin-based provider architecture"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "PayFlow API",
+      "folder": "payflow-api",
+      "category": "api-design",
+      "difficulty": "intermediate",
+      "description": "Payment processing API with idempotent transactions, webhook event delivery, and comprehensive payment lifecycle management — Stripe-inspired architecture",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Webhooks"
+      ],
+      "features": [
+        "Idempotent payment transactions",
+        "Webhook event delivery with retry",
+        "Payment lifecycle: create, capture, refund",
+        "API key authentication and rate limiting"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "VectorVault",
+      "folder": "vectorvault",
+      "category": "vector-search",
+      "difficulty": "advanced",
+      "description": "Vector database service with HNSW indexing, batch ingestion, metadata filtering, and hybrid search (dense + sparse) — Pinecone-compatible REST API",
+      "tech_stack": [
+        "Python",
+        "FAISS",
+        "FastAPI",
+        "NumPy",
+        "pgvector"
+      ],
+      "features": [
+        "HNSW indexing via FAISS for fast similarity search",
+        "Batch ingestion with metadata",
+        "Hybrid search: dense + sparse retrieval",
+        "Pinecone-compatible REST API"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "ErrorLens",
+      "folder": "errorlens",
+      "category": "observability",
+      "difficulty": "intermediate",
+      "description": "Error tracking and alerting platform with real-time error aggregation, stack trace grouping, and notification pipelines — Sentry-inspired architecture",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "WebSocket",
+        "SQLite"
+      ],
+      "features": [
+        "Real-time error aggregation via WebSocket",
+        "Automatic stack trace grouping and deduplication",
+        "Alerting rules with notification pipelines",
+        "Error trend dashboards"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "StreamForge",
+      "folder": "streamforge",
+      "category": "systems",
+      "difficulty": "advanced",
+      "description": "Event streaming platform in Rust with pub/sub messaging, partition-based ordering, and exactly-once delivery semantics — Kafka-compatible consumer group protocol",
+      "tech_stack": [
+        "Rust",
+        "tokio",
+        "TCP"
+      ],
+      "features": [
+        "Pub/sub messaging with topic partitions",
+        "Exactly-once delivery semantics",
+        "Consumer group protocol with rebalancing",
+        "Persistent message log with compaction"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "TraceScope",
+      "folder": "tracescope",
+      "category": "observability",
+      "difficulty": "intermediate",
+      "description": "APM platform with distributed tracing, service dependency mapping, latency percentile tracking, and custom metric dashboards — Datadog APM-inspired",
+      "tech_stack": [
+        "Python",
+        "OpenTelemetry",
+        "FastAPI",
+        "Grafana"
+      ],
+      "features": [
+        "Distributed tracing with span visualization",
+        "Service dependency map auto-discovery",
+        "Latency percentile tracking (p50/p95/p99)",
+        "Custom metric dashboards with Grafana"
+      ],
+      "test_status": "PASSED"
+    },
+    {
+      "title": "ModelDeploy Operator",
+      "folder": "modeldeploy-operator",
+      "category": "mlops",
+      "difficulty": "advanced",
+      "description": "Kubernetes operator in Go for automated ML model deployment with canary rollouts, health monitoring, and auto-scaling based on inference latency",
+      "tech_stack": [
+        "Go",
+        "Docker API",
+        "REST",
+        "Kubernetes"
+      ],
+      "features": [
+        "Canary rollout with traffic splitting",
+        "Health monitoring and auto-rollback",
+        "Auto-scaling based on inference latency metrics",
+        "Model versioning and A/B testing"
+      ],
+      "test_status": "PASSED"
+    }
+  ]
+}
