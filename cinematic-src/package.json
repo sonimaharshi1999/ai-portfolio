@@ -1,0 +1,21 @@
+{
+    "version":  "0.2.0",
+    "name":  "engineering-universe",
+    "scripts":  {
+                    "preview":  "vite preview",
+                    "build":  "tsc --noEmit \u0026\u0026 vite build",
+                    "dev":  "vite"
+                },
+    "devDependencies":  {
+                            "typescript":  "5.8.3",
+                            "@types/react":  "19.1.6",
+                            "vite":  "6.3.5",
+                            "@types/react-dom":  "19.1.5"
+                        },
+    "type":  "module",
+    "dependencies":  {
+                         "react":  "19.1.0",
+                         "react-dom":  "19.1.0"
+                     },
+    "private":  true
+}
