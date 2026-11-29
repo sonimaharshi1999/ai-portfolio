@@ -1,0 +1,64 @@
+[
+  {
+    "name": "desktop catalog",
+    "pass": true,
+    "details": {
+      "cards": 66,
+      "width": 1440
+    }
+  },
+  {
+    "name": "desktop WebGL and GSAP",
+    "pass": true,
+    "details": {
+      "scene": "ORBITAL SIMULATION / 3D",
+      "canvases": 2
+    }
+  },
+  {
+    "name": "project search and reset",
+    "pass": true,
+    "details": "1 match, 0 match, 66 restored"
+  },
+  {
+    "name": "category filter",
+    "pass": true,
+    "details": {
+      "category": "agentic-ai",
+      "count": 3
+    }
+  },
+  {
+    "name": "case file and trailer playback",
+    "pass": true,
+    "details": {
+      "duration": 10,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  {
+    "name": "command center",
+    "pass": true,
+    "details": "stats and case-file navigation"
+  },
+  {
+    "name": "desktop runtime exceptions",
+    "pass": true,
+    "details": 0
+  },
+  {
+    "name": "mobile reduced motion fallback",
+    "pass": true,
+    "details": {
+      "width": 390,
+      "cards": 66,
+      "heavyChunksRequested": 0
+    }
+  },
+  {
+    "name": "mobile command navigation and errors",
+    "pass": true,
+    "details": "resume navigation present; no runtime exceptions"
+  }
+]
