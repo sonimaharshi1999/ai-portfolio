@@ -15,7 +15,6 @@
     },
     "type": "module",
     "dependencies": {
-        "@react-three/fiber": "9.3.0",
         "@types/three": "0.179.0",
         "gsap": "3.13.0",
         "react": "19.1.0",
