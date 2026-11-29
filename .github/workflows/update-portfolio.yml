@@ -20,5 +20,5 @@ jobs:
         run: |
           git config user.name "Portfolio Bot"
           git config user.email "portfolio-bot@github.com"
-          git add docs/index.html docs/engineering.html docs/spiderman.html docs/resume.html
+          git add docs/index.html docs/engineering.html docs/spiderman.html docs/resume.html docs/cinematic/profile.json
           git diff --cached --quiet || (git commit -m "Synchronize portfolio with resume JSON" && git push)

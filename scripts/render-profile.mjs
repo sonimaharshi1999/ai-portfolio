@@ -32,3 +32,9 @@ const p=JSON.parse(fs.readFileSync(path.join(root,"data/resume.json"),"utf8"));
 const check=process.argv.includes("--check");
 for(const [tpl,out,mode] of [["engineering.html","index.html","dark"],["engineering.html","engineering.html","dark"],["spiderman.html","spiderman.html","spider"],["resume.html","resume.html","cv"]]){const rendered=render(fs.readFileSync(path.join(root,"templates",tpl),"utf8"),p,mode);const target=path.join(root,"docs",out);if(check){if(fs.readFileSync(target,"utf8")!==rendered)throw Error("Stale "+out)}else fs.writeFileSync(target,rendered);}
 console.log("Profile pages "+(check?"verified":"rendered"));
+
+// Keep the public cinematic catalog synchronized without exposing the entire profile export.
+const cinematicProjection={source_date:p.source_date,name:p.name,title:p.title,summary:p.summary,counts:{projects:p.ai_projects.length,technologies:Object.keys(p.ai_skills).length,credentials:p.certifications.length,publications:p.publications.length},projects:p.ai_projects.map(({title,category,difficulty,description,tech_stack,repo_url,pypi_url})=>({title,category,difficulty,description,tech_stack,repo_url,pypi_url})),experience:p.experience.map(({title,company,period,highlights})=>({title,company,period,highlights})),skills:p.existing_skills};
+const cinematicTarget=path.join(root,"docs/cinematic/profile.json");
+const cinematicJson=JSON.stringify(cinematicProjection,null,2)+"\n";
+if(check){if(fs.readFileSync(cinematicTarget,"utf8")!==cinematicJson)throw Error("Stale cinematic profile")}else{fs.mkdirSync(path.dirname(cinematicTarget),{recursive:true});fs.writeFileSync(cinematicTarget,cinematicJson);}
