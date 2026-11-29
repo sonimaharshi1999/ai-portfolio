@@ -1,0 +1,15 @@
+{
+    "private":  true,
+    "name":  "portfolio-trailers",
+    "version":  "1.0.0",
+    "dependencies":  {
+                         "@remotion/renderer":  "4.0.544",
+                         "@remotion/bundler":  "4.0.544",
+                         "remotion":  "4.0.544",
+                         "react-dom":  "19.3.1",
+                         "react":  "19.3.1"
+                     },
+    "scripts":  {
+                    "render":  "node render.cjs"
+                }
+}
